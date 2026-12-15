@@ -1,0 +1,423 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fontspec,unicode-math}
+\usepackage{microtype}
+\usepackage[hidelinks,unicode]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Fp}{\mathbb F_p}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\len}[1]{\ell(#1)}
+\newcommand{\defic}[1]{\Delta_{#1}}
+\newcommand{\C}{\mathrm C}
+\newcommand{\rh}{\varrho}
+\hypersetup{pdftitle={Two random generators in the iterated wreath power of a cyclic group of prime order},pdfauthor={Zirun Nie}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries Two random generators in the iterated\\wreath power of a cyclic group of prime order\par}
+\vspace{5pt}{\large Zirun Nie\par}Qiuzhen College, Tsinghua University\par
+{\small 16 December 2026 \quad Version 1.0}\par
+\end{center}
+\noindent\textbf{Abstract.}
+For each prime $p$, two independent Haar elements of the infinitely iterated wreath product of $C_p$ generate a subgroup whose closure almost surely has strong Hausdorff dimension one. This proves Conjecture~7.3 of Abért and Virág. For $k\ge2$ independent uniform generators at depth $n$, we bound the expected base-$p$ logarithm of the index by $C p^{(1-\delta)n}/(k-1)$, where $C$ and $\delta>0$ depend only on $p$. The main estimate controls the loss in passing from separate coordinate images to their joint image, even if one of the two generators is identical in all coordinates. It uses a word chosen in one coordinate, an order estimate in the others, and a commutator count. Applying this estimate at the root turns the growth in the number of generators available in each subtree into a contraction.
+
+\section{Random pairs and the cost of a common action}\label{intro}
+Label the children of every vertex of the rooted $p$-ary tree by $\Fp$, with $p$ prime. Write $W$ for the group of automorphisms that act locally by translations. This is the group $\Gamma(p)$ of Abért and Virág~\cite{av}. Its image $W_n$ on the first $n$ levels is a Sylow $p$-subgroup of the symmetric group on $p^n$ letters. With $W_0=1$, put
+\[
+ L_n=\log_p|W_n|=\sum_{0\le j<n}p^j=\frac{p^n-1}{p-1}.
+\]
+An element of $W_n$ has one freely specified digit at each vertex of depth less than $n$. Under uniform measure these digits are independent and uniform in $\Fp$. The same description on the infinite tree gives Haar probability.
+
+For a closed $H\le W$ let $H_n$ be its image in $W_n$. With the usual filtration by level stabilizers, its Hausdorff dimension is $\liminf_n\log_p|H_n|/L_n$ by the subgroup formula of Barnea and Shalev~\cite{bs}. When the ratio converges we call the dimension strong. Write $\defic n(S)=\log_p[W_n{:}S]$ for $S\le W_n$.
+
+\begin{theorem}\label{main}
+There exist $C<\infty$ and $0<\delta<1$, depending only on $p$, such that for all $k\ge2$, $n\ge1$, and independent uniform $g_1,\ldots,g_k\in W_n$,
+\[
+ \E\defic n(\langle g_1,\ldots,g_k\rangle)
+ \le \frac{C}{k-1}\,p^{(1-\delta)n}.
+\]
+Consequently, for two independent Haar elements of $W$ and the closed subgroup $H$ they generate, almost surely
+\[
+ \frac{\log_p|H_n|}{L_n}=1-O(p^{-\delta n/2}).
+\]
+\end{theorem}
+
+The second conclusion answers \cite[Conjecture~7.3]{av}. Abért and Virág proved the result for three generators and obtained exponential convergence for lifts of prescribed finite permutations \cite[Proposition~7.1 and Theorem~7.2]{av}. Fariña-Asategui, Garaialde Ocaña and Uria-Albizuri constructed pairs realizing every strong dimension in $[0,1]$ \cite[Corollary~E]{fgu}. The issue here is the law of a pair chosen without imposing a construction. In particular, for $n>2$ the probability of generating $W_n$ itself is zero, since the $n$ level sums of the local digits give a quotient $\Fp^n$.
+
+\subsection*{The first split}
+Take $p=2$ and condition on one generator $A$ interchanging the two children and the other $B$ fixing them. We act on the right, applying factors from left to right. Changing coordinates in the second child we may write
+\[
+ A=(1,X)\sigma,\qquad B=(Y_0,Y_1).
+\]
+Here $\sigma$ interchanges the children, and $X,Y_0,Y_1$ are independent uniform elements of $W_{n-1}$. Indeed, if the original sections of $A$ are $a_0,a_1$, conjugating both generators by $(1,a_0)$ on the left gives $X=a_0a_1$. Conditional on $A$, the new sections of $B$ are still independent and uniform. The first-level stabilizer contains
+\[
+ A^2=(X,X),\qquad B=(Y_0,Y_1),\qquad
+ ABA^{-1}=(Y_1,XY_0X^{-1}).
+\]
+Each projection therefore contains three independent uniform generators. Yet the two triples use exactly the same three random inputs. Even surjectivity of every projection would give a poor lower bound on the order of the joint image. A diagonal subgroup has that property.
+
+The following estimate is the main ingredient. It allows the dependence exhibited by $A^2$ and leaves room for arbitrary additional generators, including $ABA^{-1}$. For $D\le W_n^r$ let $D_i$ denote its coordinate images and write
+\[
+ J(D)=\log_p\left[\prod_{i=1}^r D_i:D\right]
+      =\sum_{i=1}^r\log_p|D_i|-\log_p|D|.
+\]
+\begin{theorem}[Joint image estimate]\label{joint}
+Let $X=(X_i)$ and $Y=(Y_i)$ be independent random vectors in $W_n^r$. Each $X_i$ is uniform, with unrestricted dependence among the $X_i$. The $Y_i$ are independent and uniform. For any random subgroup $D\le W_n^r$ containing $X$ and $Y$ almost surely,
+\[
+ \E J(D)\le C_0 r^2 p^n b^n
+\]
+with constants $C_0<\infty$, $0<b<1$ depending only on $p$. The bound holds also for a subgroup chosen after seeing both vectors.
+\end{theorem}
+
+We first derive Theorem~\ref{main} from Theorem~\ref{joint}. When the first level is transitive, $k$ generators give $1+p(k-1)$ independent generators in each projection. Weighting the expected deficit by $k-1$ exploits this gain at every step. With probability $p^{-k}$ all generators fix the first level pointwise and the weight stays the same.
+
+The proof of Theorem~\ref{joint} uses the loop construction and the least power from \cite[Sections~3--5]{av}. We need a loop in one coordinate whose section is a full cycle. Requiring a nonzero exponent in one letter allows us to keep the returns of the word in other coordinates uniform. The main difficulty is that the full cycle must be prescribed \emph{after} inspecting the random sections in the chosen coordinate. We avoid imposing any condition at the other vertices of that coordinate. Instead we compare two chains of kernels, one internal to each coordinate and one common to all of them. Their successive images differ by at most a centralizer factor. This is the reason that one independently sampled generator per coordinate suffices.
+
+\section{Growth in the number of generators}\label{growth}
+If $u$ is a vertex and $g$ an automorphism, the section $g|_u$ is given by $(uv)^g=u^g v^{g|_u}$. Thus
+\[
+ (g f)|_u=g|_u f|_{u^g}.
+\]
+The action through level $m$ will be called the top. In $W_{m+h}$, conditional on any given top, the sections at level $m$ are independent uniform elements of $W_h$.
+
+We recall two elementary facts about finite $p$-groups. Every proper subgroup lies in the kernel of a nonzero homomorphism to $\Fp$, since every maximal subgroup is normal of index $p$. Also
+\begin{equation}\label{characters}
+ |\operatorname{Hom}(W_h,\Fp)|=p^h.
+\end{equation}
+Indeed the rooted translations by one, supported at the vertices of a fixed ray of depths $0,\ldots,h-1$, generate $W_h$. Inductively they generate $W_{h-1}$ inside one child and the root cycle moves this copy to every child. Conversely, summing local digits at each depth gives $h$ independent homomorphisms, by the section rule and evaluation on these generators.
+
+Use the excess rank $s=k-1\ge1$ and set
+\[
+ d_n(s)=p^{-n}\E\defic n(\langle g_1,\ldots,g_{s+1}\rangle).
+\]
+A union bound over nonzero characters shows that generation fails with probability at most $(p^n-1)p^{-(s+1)}$. Since $L_n\le p^n$,
+\begin{equation}\label{crude}
+ d_0(s)=0,\qquad d_n(s)\le p^{n-s}.
+\end{equation}
+
+\begin{lemma}\label{rec}
+Assume Theorem~\ref{joint}. There are constants $A_0\ge1$ and $3/4\le b<1$ depending only on $p$ such that, with $u_s=p^{-(s+1)}$,
+\[
+ d_n(s)\le u_s d_{n-1}(s)+(1-u_s)d_{n-1}(ps)+A_0 b^n\qquad(n\ge1).
+\]
+\end{lemma}
+
+\begin{proof}
+Condition on the $s+1$ root digits. Let $K$ be the subgroup generated and $D=K\cap W_{n-1}^{p}$ the kernel of its action on the first level. We have
+\[
+ \defic n(K)=1-\log_p|K/D|+\sum_{i=1}^p\defic{n-1}(D_i)+J(D).
+\]
+If all root digits are zero, $D=K$ and the sections of the generators in each child are $s+1$ independent uniform elements. Two of the generators, viewed as vectors of sections, meet the hypotheses of Theorem~\ref{joint}.
+
+In every other case choose the first generator $A$ with nontrivial root action. Multiply each of the remaining generators on the right by a suitable power of $A$ so that the resulting elements $B_1,\ldots,B_s$ fix the first level pointwise. This preserves $K$. Conditional on $A$ and the prescribed digits, these elements are independent uniform elements of $W_{n-1}^p$, since the multiplications give bijections of the respective fibers onto the kernel. This conditional law is independent of $A$.
+
+The elements $A^p,B_1$ lie in $D$. The section of $A^p$ at a child is an ordered product of the $p$ independent uniform sections of $A$, each used once. Consequently each section of $A^p$ is uniform. The vector of these sections is independent of $B_1$, as required for Theorem~\ref{joint}.
+
+Fix a child $i$. For $0\le j<p$ and $1\le l\le s$ the section of $A^j B_l A^{-j}$ there is
+\[
+ A^j|_i\, B_l|_{i^{A^j}}\,(A^j|_i)^{-1}.
+\]
+Conditional on $A$, these $ps$ entries are independent and uniform. Each uses a different pair $(l,i^{A^j})$, and conjugation is a bijection. Their joint law is constant in $A$, so they are independent of $A^p|_i$. Thus $D_i$ contains $1+ps$ independent uniform elements.
+
+Apply the joint estimate in either case with $r=p$ and depth $n-1$. After division by $p^n$, it costs at most $C_0 p b^{n-1}$, in addition to a possible root cost $p^{-n}$. Enlarging $b$ to at least $3/4$ and choosing $A_0$ large enough gives the assertion on averaging over root digits.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main} assuming Theorem~\ref{joint}]
+We claim, simultaneously for all $s\ge1$, that
+\begin{equation}\label{rankbound}
+ s\,d_n(s)\le 12 A_0 n b^n .
+\end{equation}
+The assertion holds at $n=0$. If $n\ge1$ and $s\ge 2n$, then \eqref{crude} gives $s\,d_n(s)\le 2n p^{-n}$, since $s p^{-s}$ is nonincreasing for $s\ge1$.
+
+For $1\le s<2n$, multiply the recurrence by $s$ and apply the induction hypothesis. The coefficient on the preceding bound is at most
+\[
+ u_s+\frac{1-u_s}{p}\le\frac58 .
+\]
+It follows that
+\[
+ s\,d_n(s)\le \frac58\cdot12 A_0(n-1)b^{n-1}+2n A_0 b^n
+ \le 12 A_0 n b^n,
+\]
+where the last inequality uses $b\ge3/4$. This proves \eqref{rankbound}. Choose $\delta>0$ small enough that $p^\delta b<1$ and absorb $n$ in the exponential.
+
+The projection of a Haar pair in $W$ to every $W_n$ is uniform. By Markov's inequality the probability that $\defic n(H_n)>p^{(1-\delta/2)n}$ is at most $C p^{-\delta n/2}$. These probabilities are summable, so Borel--Cantelli and $L_n\ge p^{n-1}$ give the almost sure assertion.
+\end{proof}
+
+\section{Comparing two chains of kernels}\label{ordered}
+Consider a finite linearly ordered set $I$ partitioned into blocks by a map $\pi:I\to\{1,\ldots,r\}$. For $M\le G^I$ with $G$ finite write $M_b$ for its projection onto the block $\pi^{-1}(b)$ and $x_i$ for the $i$-th entry of $x$. The order may interlace the blocks.
+
+\begin{lemma}\label{tri}
+Suppose that for each $i\in I$ we have chosen $t_i\in M$ satisfying
+\[
+ (t_i)_j=1 \qquad(j>i,\ \pi(j)\ne\pi(i)).
+\]
+Then
+\[
+ \frac{\prod_b |M_b|}{|M|}\le
+ \prod_{i\in I}|\C_G((t_i)_i)|,
+\]
+where $\C_G(a)$ is the centralizer of $a$ in $G$.
+\end{lemma}
+
+\begin{proof}
+Let $C_i$ be the group of possible $i$-th entries of elements $x\in M$ satisfying $x_j=1$ at all $j>i$ with $\pi(j)=\pi(i)$. Let $D_i$ be the corresponding group when $x_j=1$ is imposed at \emph{all} $j>i$. Imposing the entries in reverse order and multiplying the successive indices gives
+\[
+ \prod_i |C_i|=\prod_b |M_b|,\qquad
+ \prod_i |D_i|=|M|.
+\]
+In the first identity the procedure is performed separately in each block image.
+
+Fix $i$ and set $a=(t_i)_i$. For a lift $x$ as in the definition of $C_i$, the commutator $x t_i x^{-1}t_i^{-1}$ is trivial at every later entry. In the same block this follows from the condition on $x$, and in every other block from the condition on $t_i$. Therefore
+\[
+ C_i\longrightarrow D_i,\qquad u\longmapsto u a u^{-1}a^{-1}
+\]
+is a well-defined map of sets. Equality of two values forces the quotient of the inputs to centralize $a$. Every fiber thus has size at most $|\C_G(a)|$. Multiplication of the resulting inequalities proves the lemma.
+\end{proof}
+
+We shall apply Lemma~\ref{tri} to sections in $W_h$. If $g\in W_h$ acts as a single cycle on the $p^h$ leaves, then for every positive integer $e$,
+\begin{equation}\label{central}
+ \log_p|\C_{W_h}(g^e)|\le h e .
+\end{equation}
+In fact $g^e$ has $\gcd(e,p^h)\le e$ cycles. A commuting permutation is determined by the images of one leaf in each cycle. Each image has at most $p^h$ choices, and the leaf action is faithful. A full cycle $g$ exists, for instance addition by one with the low digit first. Even when $e\ge p^h$, the displayed bound remains valid.
+
+An entry for which we have no useful $t_i$ may be assigned the identity, at cost $L_h$ on the logarithmic scale. We will therefore estimate a mean cost for a \emph{single} entry. No simultaneous success outside an exceptional event is needed.
+
+\section{A marked component over a fixed address}\label{marked}
+At a fixed level let $x,y$ be the permutations induced by two tree automorphisms. In the directed graph of two permutations, we retain all edges, including loops and parallel edges, and allow backward traversal. A word is a walk with a specified initial vertex. Its exponent in the second letter counts forward traversals of that letter minus backward traversals.
+
+\subsection*{The least power}
+Fix an orbit $O$ of $\langle x,y\rangle$. For a power $q$ of $p$, including $1$, consider the components in $O$ for the two letters $x,z=y^q$. Call such a component \emph{marked} if it has a closed walk whose exponent in $z$ is nonzero modulo $p$. The exponent is counted in units of $z$, before expanding $z$ into $y$-edges. Changing the basepoint of the closed walk by a path and its inverse preserves the exponent. Define
+\[
+ q(O)=\min\{p^j:j\ge0,\ \text{some component in $O$ for $x,y^{p^j}$ is marked}\}.
+\]
+This exists since $y$ has $p$-power order. At level $d$, $q(O)\le p^d$, as every cycle length of $y$ divides $p^d$.
+
+Already for $p=2$ the power matters. If $x$ is the identity and $y$ interchanges the two first-level vertices, a closed walk must use $y$ with even exponent. Passing to $y^2$ marks each singleton. The section of $y^2$ at either vertex is uniform conditional on this top, but the two sections are conjugate. This example illustrates why we use the law on just one component at a time.
+
+We record an orbitwise form of the disjointness argument in \cite[Definition~5.2 and proof of Lemma~5.4]{av}.
+
+\begin{lemma}\label{disjoint}
+Suppose $q=p^j\le q(O)$ and $Q\subseteq O$ is any component for $x,y^q$. Then the sets $Q,Q^y,\ldots,Q^{y^{q-1}}$ are pairwise disjoint.
+\end{lemma}
+\begin{proof}
+An intersection would give $u,v\in Q$ and $0<d<q$ with $u^{y^d}=v$. Write $d=p^l t$, where $p\nmid t$ and $l<j$. Go from $u$ to $v$ by the $t$ steps of $y^{p^l}$ and return along an $x,y^q$ path in $Q$. Replacing every $y^q$ on the return by $p^{j-l}$ steps of $y^{p^l}$ gives a closed walk with exponent $t$ modulo $p$ in the new letter. This contradicts $p^l<q(O)$.
+\end{proof}
+
+Now expose the top through level $d$ of an independent uniform pair $X,Y$ in $W_{d+h}$ and write $x,y$ for this top action on the vertices at depth $d$. A forward edge starting at $u$ is labeled by the corresponding section, and a backward traversal uses the inverse label. For the letter $Y^q$ the label is
+\begin{equation}\label{expand}
+ (Y^q)|_u=Y|_u\,Y|_{u^y}\cdots Y|_{u^{y^{q-1}}}.
+\end{equation}
+For $u$ in a single $Q$ as in Lemma~\ref{disjoint}, all inputs on the right, over all $u\in Q$, are distinct by the lemma and bijectivity of $y$. Thus the $Y^q$ labels on $Q$ are independent and uniform in $W_h$, even conditional on all of $X$. Given only the top, the two families of edge labels on $Q$ are jointly independent and uniform. We make no assertion of independence between different $Q$'s.
+
+\subsection*{Loop labels}
+Let $a=|Q|$. Choose a basepoint and a spanning tree of the underlying multigraph on $Q$, using only the top. Each non-tree edge defines a based loop by taking the tree path to its source, traversing the edge and returning in the tree. There are $2a-(a-1)=a+1$ such loops. Their labels, multiplied in traversal order, are independent uniform elements of $W_h$. Indeed, conditional on the tree labels, each is a different independent uniform label multiplied on either side by fixed factors. This is the spanning-tree argument of \cite[Lemma~3.4]{av}.
+
+Every based walk returning to the basepoint is a product of these loops and their inverses after cancellation of backtracking. To see this insert the paths to and from the basepoint between consecutive edges. The factors for tree edges cancel internally. In particular the exponent vector $e\in\Fp^{a+1}$ of the loops in $Y^q$ is nonzero precisely when $Q$ is marked.
+
+\begin{lemma}[Reciprocal moment]\label{grow}
+Fix a deterministic address $v$ at depth $m$. For $0\le d\le m$, let $O_d$ be the orbit of its ancestor at depth $d$ under an independent uniform pair. Let $a_d$ be the largest size of a marked component in $O_d$ at the least power $q(O_d)$. Then
+\[
+ \E\frac{1}{a_m}\le \theta^m,\qquad
+ \theta=\frac{2p-1}{p^2}\le\frac34 .
+\]
+The one-step constant is attained from the root.
+\end{lemma}
+
+\begin{proof}
+Condition on the top through depth $d<m$. Choose a largest marked component $Q$ as in the statement, resolving ties by the top. Put $a=a_d$, $q=q(O_d)$ and use the loops just described. At the next digit the loop labels form a uniform vector $\lambda\in\Fp^{a+1}$. The exponent vector $e$ is fixed and nonzero.
+
+No smaller power can mark a component in $O_{d+1}$, since projection of a closed walk preserves its exponent. The orbit $O_{d+1}$ projects onto $O_d$, so it contains a lift of the basepoint of $Q$, even if the original address at depth $d$ lies outside $Q$.
+
+If $\lambda$ is outside the span of $e$, the two linear forms on loop counts are independent. Some word in the loops translates the last digit by one, and another has translation zero and exponent one. The first makes the $p$ children of the basepoint transitive. Lifting paths from that point then puts all $pa$ children over $Q$ in one component. The second word marks it. Hence $a_{d+1}\ge pa$.
+
+If $\lambda=0$, every based loop has zero translation. Starting at a lift in $O_{d+1}$, lifting paths therefore gives exactly one child over each vertex of $Q$, independently of the path. The marking loop still closes, giving $a_{d+1}\ge a$. Only when $\lambda$ is a nonzero multiple of $e$ do we use just $a_{d+1}\ge1$, allowing even a change of the least power.
+
+The respective probabilities are $1-p^{-a}$, $p^{-a-1}$ and $(p-1)p^{-a-1}$. Thus, conditionally on the top,
+\begin{align*}
+ a\,\E(1/a_{d+1}\mid\text{top})
+ &\le \frac{1-p^{-a}}{p}+p^{-a-1}+(p-1)a p^{-a-1}\\
+ &=\frac1p+(p-1)a p^{-a-1}\le \frac{2p-1}{p^2},
+\end{align*}
+since $pa\le p^a$ for integers $a\ge1$. Iteration from $a_0=1$ proves the estimate. At $d=0$ the first generator has a nonzero first digit with probability $1-1/p$, in which case $a_1=p$. Otherwise $a_1=1$, including when we have to pass to $y^p$. This gives equality in the first step.
+\end{proof}
+
+\begin{lemma}[Prescribed section]\label{prescribe}
+Expose the top at depth $m$ for a uniform independent pair in $W_{m+h}$, and fix $v$ as in Lemma~\ref{grow}. Write $q=q(O_m)$. Except with probability at most $(h+1)\theta^m$, the following holds for a basepoint $u$ of the chosen component $Q$. For each $g\in W_h$ there is a word $w$ in $X,Y^q$ with exponent one modulo $p$ in the second letter which fixes $u$ and has section $g$ at $u$.
+\end{lemma}
+\begin{proof}
+Work at the chosen basepoint of the largest marked $Q$. Conditional on the top we have $a+1$ independent uniform loop labels $Z_j\in W_h$, where $a=a_m$. Pair them with the exponent entries $e_j$. If the pairs $(Z_j,e_j)$ fail to generate $W_h\times\Fp$, then for some homomorphism $\chi:W_h\to\Fp$ and $c\in\Fp$, not both zero,
+\[
+ \chi(Z_j)+c e_j=0\qquad(1\le j\le a+1).
+\]
+Here $\chi$ must be nonzero since $e\ne0$. For each such $\chi,c$ the probability is $p^{-a-1}$. By \eqref{characters} the failure probability is at most
+\[
+ \min\{1,p^{h-a}\}\le\frac{h+1}{a}.
+\]
+For $a>h$ the last bound follows from $p^{a-h}\ge1+(a-h)$. Average using Lemma~\ref{grow}.
+
+On success a product of the pairs and their inverses realizes $(g,1)$. The corresponding concatenation of based loops is the required word.
+\end{proof}
+
+The distinction between $v$ and $u$ matters. We select $w$ at $u$ and first analyze this same word in other coordinates. Only at the end do we transport the resulting element to $v$. The path doing so can use $Y$ itself even when $q>1$.
+
+For example, take the binary tree of depth two, with $x=(10\ 11)$ and $y=(00\ 10)(01\ 11)$ in cycle notation. The full orbit has four points. Only $y$ changes the first digit, so every closed walk has even $y$-exponent. At $q=2$ every component is marked, and the unique largest one is $\{10,11\}$. To reach it from $00$ we really do need the original letter $y$.
+
+\section{Return sections with one random letter}\label{law}
+We now hold the first letter fixed. This is essential when different coordinates share that letter. The second letter will be uniform in a fiber of a wreath product.
+
+\begin{lemma}[Substitution with constants]\label{word}
+Let $P$ be a finite $p$-group. In a word $w$ with constants in $P$, suppose the exponent of the variable $z$ is prime to $p$. Then $z\mapsto w(z)$ permutes $P$. For any quotient map $\pi:P\to T$ it restricts to a bijection from the fiber over $t$ onto the fiber over $\bar w(t)$, where the constants in $\bar w$ are projected by $\pi$.
+\end{lemma}
+\begin{proof}
+This is the one-variable case of the substitution argument in \cite[Lemma~4.7]{av}. Induct on $|P|$, starting with the trivial group. The center $Z$ of a nontrivial finite $p$-group is nontrivial. If $w(z)=w(z')$, induction modulo $Z$ gives $z'=zc$ for $c\in Z$. Then $w(z')=w(z)c^a$ with $a$ the exponent in question, so $c^a=1$ and $c=1$. Finiteness gives bijectivity. Since the induced map on $T$ is also bijective, the assertion on fibers follows.
+\end{proof}
+
+Let $x,y$ be the tops at depth $m$ of a pair in $W_{m+h}$. Suppose we have fixed all of $X$ and that conditional on these data the level-$m$ sections of $Y$ are independent uniform elements of $W_h$. Let $O'$ be an orbit of $\langle x,y\rangle$ on this level.
+
+\begin{lemma}\label{foreign}
+Let $q$ be a power of $p$ with $q\le q(O')$. Fix a word $w$ in $X,Y^q$ with exponent prime to $p$ in the second letter, chosen independently of the unexposed sections of $Y$ given the data. Write $w$ also for its evaluation. For each cycle of its top on $O'$, take one vertex $u$ fixed in advance from that cycle using the top, and let $d$ be its cycle length. Then
+\[
+ (w^d)|_u
+\]
+is uniform in $W_h$, conditionally on the data and the choice of word.
+\end{lemma}
+\begin{proof}
+The cycle lies in a single component $Q'$ for $x,y^q$. By Lemma~\ref{disjoint} and \eqref{expand}, the vector of sections of $Y^q$ there is uniform on $W_h^{Q'}$. Let $T$ be the permutation group on $Q'$ induced by $\langle x,y^q\rangle$. It is a $p$-group. In $W_h^{Q'}\rtimes T$ the variable is uniform in the full fiber over the action of $y^q$, and the restriction of $X$ is a constant. By Lemma~\ref{word} the vector of sections of $w$ on $Q'$ is uniform on $W_h^{Q'}$. The return is a product of distinct entries of this vector, so is uniform.
+\end{proof}
+
+The next calculation will let us use all returns without a joint independence claim. For a permutation $f$ of a level, put $S(f)=\sum_C |C|^2$, summed over the cycles. Write
+\[
+ F=p^2-p+1,\qquad \eta=\frac{\sqrt F}{p}<1 .
+\]
+\begin{lemma}\label{order}
+If $Z$ is uniform in $W_h$, then $\E\,\ord(Z)^2\le \E S(Z)=F^h$, where the cycles are on the leaves. For any $N\ge1$ random variables with these marginals, their maximum order $R$ satisfies $\E R\le\sqrt N F^{h/2}$.
+\end{lemma}
+\begin{proof}
+All cycle lengths are powers of $p$, so the order is the largest cycle length. At height zero $S=1$. Conditional on a trivial first digit, the expected sum of squares is $p$ times the expectation one level down. Conditional on a nontrivial first digit, every cycle visits all $p$ children. Its length is $p$ times a cycle length of the return to one given child. This return is uniform in $W_{h-1}$, as it is a product of the independent sections. The multiplier in the recursion for $\E S$ is therefore
+\[
+ \frac1p\,p+\left(1-\frac1p\right)p^2=F .
+\]
+Finally $R^2$ is bounded by the sum of the squared orders. Apply Cauchy--Schwarz.
+\end{proof}
+
+This calculation is a second-moment use of the cycle recursion studied in \cite[Section~2]{av}. We need the maximum of many return orders because a single power of the word has to work on all the cycles.
+
+\section{Proof of the joint image estimate}\label{joining}
+We give the finite-depth bound before optimizing the split of the tree. For $m+h=n$ we claim
+\begin{equation}\label{estimate}
+ p^{-n}\E J(D)\le
+ r^2 p^{-h}+r(h+1)\theta^m
+       + h r^{3/2} p^{3m/2}\eta^h .
+\end{equation}
+This form separates the price of cutting at level $m$, the cost of a missing loop, and the cost of the common power.
+
+Let $M$ be the kernel of the action of $D$ on level $m$ in all coordinates. Its sections identify $M$ with a subgroup of the direct product of $rp^m$ copies of $W_h$, divided into $r$ blocks of $p^m$ entries each. Since $[D:M]\le p^{r L_m}$ and $[D_i:M_i]\le [D:M]$,
+\begin{equation}\label{topcost}
+ J(D)\le r^2 L_m+\log_p\frac{\prod_i |M_i|}{|M|}.
+\end{equation}
+The order of the entries for Lemma~\ref{tri} is chosen as follows. Expose the tops of $X,Y$ in all coordinates. Within each coordinate $i$, form the full orbits $O$ for the top pair $x_i,y_i$. List all these orbits from all coordinates in nondecreasing order of $q(O)$, with ties resolved deterministically. Keep the vertices of each orbit consecutive and order them arbitrarily within it.
+
+Fix a coordinate $i$ and a deterministic vertex $v$ there. Its position in the list is random. Let $O$ be its full orbit and $q=q(O)$. In this coordinate use Lemma~\ref{prescribe} to select a word $w$ fixing the chosen basepoint $u$ of $Q\subseteq O$, whose section there is a fixed full cycle $g\in W_h$. On failure assign the identity as the witness at $(i,v)$. The unconditional probability of failure at this particular entry is at most $(h+1)\theta^m$ because $X_i,Y_i$ are an independent uniform pair.
+
+Make the selection on success deterministic from the tops and the sections of $X_i,Y_i$, for example by taking the first suitable word in a fixed enumeration. Now condition on
+\begin{equation}\label{info}
+ \mathcal F_i=\sigma(\text{all tops},X_1,\ldots,X_r,Y_i).
+\end{equation}
+The chosen word and success event at $(i,v)$ are determined. In every other coordinate $j$, all the sections of $Y_j$ at level $m$ are still independent and uniform. We have used no extra conditioning on $D$ or on any success events at other entries.
+
+Evaluate $w$ in the vectors $X,Y^q$, obtaining an element of $D$. On each later full orbit $O'$ in a different coordinate we have $q\le q(O')$. Lemma~\ref{foreign} applies there, since the exponent in the letter $Y^q$ is one modulo $p$. Take one return for each cycle on all these orbits. Let $R$ be the largest order of these returns, or $1$ if the list is empty. The list length is determined by \eqref{info} and is at most $rp^m$. Lemma~\ref{order} gives
+\begin{equation}\label{max}
+ \E(R\mid\mathcal F_i)\le \sqrt{rp^m}\,F^{h/2}
+\end{equation}
+on the success event. The estimate holds also for the empty list.
+
+Put $e=p^m R$. Every cycle length at level $m$ divides $p^m$, so $w^e$ belongs to $M$. For a chosen return of length $d$, its section in $w^e$ is the return raised to $e/d$, a multiple of $R$. All return orders divide $R$, since they are powers of $p$. The other returns in the same cycle are conjugate to this one. Hence $w^e$ has trivial sections throughout the required later orbits. At $u$ in coordinate $i$, the section of $w^e$ is $g^e$.
+
+Take a word $z$ in $X,Y$ sending $v$ to $u$ in coordinate $i$. Then $t=z w^e z^{-1}\in M$ has at $v$ a conjugate of $g^e$. Each full orbit in each coordinate is invariant under $z$, so the required vanishing is preserved. This gives precisely the witness of Lemma~\ref{tri} at $(i,v)$, without imposing any vanishing in block $i$.
+
+Write $B_{i,v}$ for the base-$p$ logarithm of the centralizer of the resulting section at $(i,v)$, using the identity on failure. By \eqref{central} and \eqref{max},
+\[
+ \E B_{i,v}\le L_h(h+1)\theta^m
+           + h p^m\sqrt{rp^m}\,F^{h/2}.
+\]
+This bound holds for each fixed address. Although the information in \eqref{info} changes with the target coordinate, Lemma~\ref{tri} is deterministic once all entries have been assigned. Thus we may sum these unconditional bounds. Using \eqref{topcost}, $L_m\le p^m$ and $L_h\le p^h$ gives \eqref{estimate}.
+
+Finally choose $\lambda\in(0,1)$ so small that $p^{3\lambda/2}\eta^{1-\lambda}<1$ and put $m=\lfloor\lambda n\rfloor$. All three terms in \eqref{estimate} are bounded by $C_0 r^2 b^n$ after increasing $C_0$ and choosing $b<1$ sufficiently close to one. This proves Theorem~\ref{joint}, and hence also Theorem~\ref{main}.\hfill$\square$
+
+\begin{remark}\label{many}
+For $r=r_n$ copies and two independent uniform elements of $W_n^r$, the separate coordinate deficits are controlled by Theorem~\ref{main}. Adding them to $J(D)$ shows that the expected log index divided by $r L_n$ tends to zero exponentially even for $r_n\le p^{c n}$, for a sufficiently small $c=c(p)>0$. This conclusion uses the uniform dependence on $r$ in Theorem~\ref{joint}.
+\end{remark}
+
+\section{Prescribed permutations and subtrees}\label{forest}
+Two variants of the original three-generator theorem follow with the same number of random inputs as in Theorem~\ref{main}.
+
+\begin{corollary}\label{lift}
+Let $T$ be a finite $p$-group acting on a nonempty finite set $U$. Fix $\sigma,\tau\in T$ and take independent uniform lifts of them to $W^U\rtimes T$, with $T$ permuting the factors. If $K_n$ is the generated image in $W_n^U\rtimes T$, then
+\[
+ \E\log_p[W_n^U:K_n\cap W_n^U]\le C_{p,U,T}\,p^{(1-\delta)n}.
+\]
+Almost surely the density in the forest tends to one exponentially. This is the two-generator version of \cite[Proposition~7.1]{av}.
+\end{corollary}
+
+\begin{proof}
+Choose $d$ with $p^d\ge |U|+|T|$. Adjoin the regular $T$-set and then fixed points to get a faithful action on $p^d$ letters. By Sylow conjugacy, after relabeling we may put $T$ inside $W_d$. Apply Theorem~\ref{main} in $W_{n+d}$ conditional on the two tops at level $d$ being exactly $\sigma,\tau$. This conditioning costs a factor of at most $|W_d|^2$ in the expectation of a nonnegative variable. The sections below $U$ now have the required law.
+
+For the generated group $H\le W_{n+d}$ put $P=W_n^{p^d}$. Projection of $H\cap P$ onto the coordinates in $U$ lies in $K_n\cap W_n^U$. It follows that
+\[
+ [W_n^U:K_n\cap W_n^U]\le[P:H\cap P]\le[W_{n+d}:H].
+\]
+Faithfulness on the enlarged set ensures that a word fixing the entire level has trivial value in $T$, even when the original action on $U$ had a kernel. The almost sure statement follows as in Theorem~\ref{main}.
+\end{proof}
+
+\begin{corollary}\label{antichain}
+Let $V$ be a finite or countable antichain of tree vertices, and let $P_V\le W$ be the direct product of the full copies of $W$ acting below the vertices of $V$. For two independent Haar elements of $P_V$ the closed subgroup they generate has almost surely the same strong dimension in $W$ as $P_V$, namely
+\[
+ \sum_{v\in V}p^{-|v|},
+\]
+where $|v|$ is depth. This holds also for an independent Haar pair in any open subgroup of $P_V$. If $V$ is infinite the generated closed group is almost surely free pro-$p$ of rank two.
+\end{corollary}
+
+\begin{proof}
+Disjointness of the cylinders gives $\sum_{v\in V}p^{-|v|}\le1$. At depth $n$ the product has log order $\sum_{v\in V,\ |v|\le n}L_{n-|v|}$. Dividing by $L_n$ and using $L_{n-j}/L_n\le p^{-j}$ gives the stated limit by dominated convergence.
+
+Fix a nonempty finite $V_0\subseteq V$, and let $d$ be its maximum depth. Condition on the two actions in these subtrees through the common level $d$. Below that level the $u=\sum_{v\in V_0}p^{d-|v|}$ vertices have independent uniform sections for both generators. Corollary~\ref{lift} shows that their joint contribution to the log order of the projected subgroup is at least $(1-o(1))uL_{n-d}$. The lower limit of the dimension ratio is therefore at least $\sum_{v\in V_0}p^{-|v|}$. Take a countable exhaustion to obtain the assertion.
+
+For infinite $V$, every finite $p$-group with an ordered generating pair embeds into some $W_j$ by its regular action and Sylow conjugacy. Each coordinate of $P_V$ has the same positive probability of realizing this pair in $W_j$. Almost surely some coordinate does so, simultaneously for the countably many finite marked groups. The canonical map from the free pro-$p$ group on two generators to the generated group thus has kernel contained in every open normal subgroup, so is injective. The assertions for open subgroups follow by conditioning on both elements belonging to the subgroup, an event of positive probability.
+\end{proof}
+
+Taking $V$ to be the terminal vertices of a subtree in which each vertex has either zero or $p$ children recovers the setting of \cite[Proposition~7.5]{av}. The argument for freeness follows the finite-quotient argument there. The independence of the sections is specific to these groups. The general question for an arbitrary closed subgroup of $W$ \cite[Question~7.7]{av} is outside the scope of the result.
+
+\section{Verification}\label{audit}
+The accompanying Lean~4 files check selected parts of the argument. They prove the ordered comparison of kernels in Lemma~\ref{tri}, the centralizer count, the common-power calculation for a return, and disjointness in Lemma~\ref{disjoint} for walks with signed exponents. They also verify the finite-field calculation and reciprocal estimate used in Lemma~\ref{grow}, the union bound for the character test given its finite cover by surjective characters, and the induction \eqref{rankbound} from the scalar recurrence. The formalization also treats a particular dependence issue in Lemma~\ref{foreign}. Starting from a least-power condition on walks, \texttt{Foreign.lean} proves equal fiber sizes for the return section of a fixed word on a component. The proof uses disjoint expanded paths and substitution in an explicit finite wreath product. Words are encoded with positive occurrences of the variable. Inverses can be replaced by $p^j-1$ copies for a sufficiently large $j\ge1$, preserving the exponent modulo $p$. The file \texttt{Adaptive.lean} bounds the mean maximum given marginal second moments, allowing the family of returns to depend on the exposed data. The theorem \texttt{joint\_law} in \texttt{Root.lean} proves equal fiber sizes for the tuple of sections in a fixed child after the first-level reduction of Lemma~\ref{rec}.
+
+The formalization is partial. The identification of the random tree data with the inputs to these lemmas, the cycle recursion, the construction of the witnesses in Section~\ref{joining}, and the passage from finite levels to Hausdorff dimension are justified in the text.
+
+The program \texttt{verify\_small.py} enumerates all ordered pairs at binary depths one through three and ternary depths one and two. Among its tests are the two exceptional case bounds in the proof of Lemma~\ref{grow}, checked separately at each parent configuration and address, and the conditional joint distribution of the $1+p$ generators in a child when the first level is transitive. For example, at binary depth three the mean log index is $43099/16384$ and the least marking power reaches eight. The latter case occurs for $128$ of the $131072$ pointed pairs. These are checks on the finite arguments, independent of the passage to the limit.
+
+\section*{Acknowledgment}
+Zirun Nie set the research objective of solving published problems and requested rigorous proofs and reproducible checks. Astra, the OpenAI Codex assistant, identified the conjecture, developed the mathematical arguments, wrote the manuscript and the verification code, and ran the finite tests and Lean checks.
+
+\begin{thebibliography}{9}
+\bibitem{av} M. Abért and B. Virág, Dimension and randomness in groups acting on rooted trees, \emph{J. Amer. Math. Soc.} 18 (2005), 157--192. \href{https://doi.org/10.1090/S0894-0347-04-00467-9}{doi:10.1090/S0894-0347-04-00467-9}. Numbering as in \href{https://arxiv.org/pdf/math/0212191\#page=23}{arXiv:math/0212191}.
+\bibitem{bs} Y. Barnea and A. Shalev, Hausdorff dimension, pro-$p$ groups, and Kac--Moody algebras, \emph{Trans. Amer. Math. Soc.} 349 (1997), 5073--5091. \href{https://doi.org/10.1090/S0002-9947-97-01918-1}{doi:10.1090/S0002-9947-97-01918-1}.
+\bibitem{fgu} J. Fariña-Asategui, O. Garaialde Ocaña and J. Uria-Albizuri, On finitely generated Hausdorff spectra of groups acting on rooted trees, \emph{Trans. Amer. Math. Soc.}, \href{https://doi.org/10.1090/tran/9848}{doi:10.1090/tran/9848}. See Corollary~E of \href{https://arxiv.org/pdf/2504.11948v1\#page=5}{arXiv:2504.11948v1}.
+\end{thebibliography}
+\end{document}

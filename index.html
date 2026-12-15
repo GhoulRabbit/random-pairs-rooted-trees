@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two random generators in the iterated wreath power of a cyclic group of prime order · Zirun Nie</title>
+<meta name="description" content="A proposed proof of Abért and Virág’s two-random-elements conjecture on rooted trees, with a quantitative log-index estimate for finite iterated wreath products.">
+<meta name="citation_title" content="Two random generators in the iterated wreath power of a cyclic group of prime order">
+<meta name="citation_author" content="Nie, Zirun">
+<meta name="citation_author_institution" content="Qiuzhen College, Tsinghua University">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_pdf_url" content="https://ghoulrabbit.github.io/random-pairs-rooted-trees/paper.pdf">
+<link rel="canonical" href="https://ghoulrabbit.github.io/random-pairs-rooted-trees/">
+<style>
+html{color:#1d2530;background:#fff}body{font:18px/1.6 Georgia,"Times New Roman",serif;max-width:41em;margin:0 auto;padding:7vh 6vw 5vh}
+h1{margin:.38em 0;line-height:1.13;font-size:clamp(1.95rem,4vw,2.6rem);font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:1.25em;margin:1.65em 0 .4em;line-height:1.35}
+header>p{margin:.6em 0;color:#53606a}
+.brow{font:600 .74rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#285863}
+a{color:#145566;text-underline-offset:.17em}nav{display:flex;gap:1.05em;align-items:center;flex-wrap:wrap;font:500 .96rem system-ui,sans-serif;margin:1.6em 0 2.2em;padding:1em 0;border-block:1px solid #d0d8da}
+nav a:first-child{background:#133f4a;color:#fff;padding:.6em 1.1em;border-radius:.3rem;text-decoration:none}
+[lang=zh-CN]{font-family:"Songti SC",SimSun,serif;line-height:1.82}
+footer{border-top:1px solid #d0d8da;margin-top:2.5em;padding-top:1em;font-size:.88em;color:#394755}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem;line-height:1.45;background:#f4f7f7;padding:1rem}summary{cursor:pointer;color:#145566}
+</style>
+</head>
+<body>
+<header>
+<div class="brow">Preprint · Version 1.0 · 16 December 2026</div>
+<h1>Two random generators in the iterated wreath power of a cyclic group of prime order</h1>
+<p>Zirun Nie · Qiuzhen College, Tsinghua University</p>
+</header>
+<nav aria-label="Paper resources"><a href="paper.pdf">Read the PDF</a><a href="paper.tex">XeLaTeX</a><a href="https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/v1.0/lean">Lean proofs</a><a href="finite_checks.txt">Finite checks</a><a href="https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/v1.0">Version 1.0</a></nav>
+<main>
+<h2>Abért and Virág’s Conjecture 7.3</h2>
+<p>Do two independent random elements of a Sylow pro-p subgroup of the automorphism group of the rooted p-ary tree generate a subgroup whose closure has Hausdorff dimension one almost surely?</p>
+<p>The original <a href="https://arxiv.org/pdf/math/0212191#page=23">Theorem 7.2</a> treats three independent generators. <a href="https://arxiv.org/pdf/2504.11948v1#page=5">Corollary E of Fariña-Asategui, Garaialde Ocaña and Uria-Albizuri</a> gives a deterministic result on pairs realizing prescribed dimensions.</p>
+<h2>Quantitative result</h2>
+<p>For each prime <i>p</i>, two independent Haar elements of the infinite iterated wreath product of <i>C</i><sub>p</sub> almost surely generate a subgroup whose closure has strong Hausdorff dimension one. For <i>k</i> ≥ 2 independent uniform elements of the finite group at depth <i>n</i>, the expected base-<i>p</i> log index is at most <i>Cp</i><sup>(1−δ)<i>n</i></sup>/(<i>k</i>−1), for constants <i>C</i> and δ &gt; 0 depending only on <i>p</i>.</p>
+<p>The proof compares the joint image with its coordinate projections, allowing one generator to be identical in every coordinate. The bound applies after conditioning on the first-level permutations. The number of available generators in one child then grows from <i>k</i> to 1+<i>p</i>(<i>k</i>−1) when the first level is transitive.</p>
+<section lang="zh-CN">
+<h2>两个随机元素能否生成满维子群</h2>
+<p>在有根 p 叉树的自同构群的 Sylow pro-p 子群中，两个独立随机元素生成的子群，其闭包是否几乎必然具有满豪斯多夫维数？</p>
+<p>Abért 和 Virág 证明了三个独立随机生成元几乎必然给出满维子群。本文将生成元个数降到两个，并估计了每个有限层上子群指数的对数期望。把树拆成第一层以下的子树，每棵子树上可用的生成元都变多了，但不同子树会共用同一批随机信息。证明按轨道排序，用交换子估计各投影的阶之积与联合像的阶之比。即使第一个生成元在所有坐标上完全相同，估计依旧成立。</p>
+</section>
+<h2>Verification</h2>
+<p>The <a href="https://github.com/GhoulRabbit/random-pairs-rooted-trees/blob/v1.0/lean/README.md">Lean companion</a> proves selected results on finite groups, word substitutions, conditional counting and the rank recursion. The paper gives the full argument. The <a href="verify_small.py">separate Python checks</a> enumerate all ordered pairs in five small tree groups.</p>
+<h2>Citation</h2>
+<p>Zirun Nie, <cite>Two random generators in the iterated wreath power of a cyclic group of prime order</cite>, version 1.0, 2026. <a href="CITATION.cff">Citation file</a></p>
+<details><summary>BibTeX</summary><pre>@misc{Nie2026RandomPairs,
+  author = {Nie, Zirun},
+  title = {Two random generators in the iterated wreath power of a cyclic group of prime order},
+  year = {2026},
+  note = {Preprint, version 1.0},
+  url = {https://ghoulrabbit.github.io/random-pairs-rooted-trees/}
+}</pre></details>
+</main>
+<footer>Zirun Nie set the research objective and requested reproducible checks. Astra, the OpenAI Codex assistant, identified the conjecture, developed the arguments, wrote the paper and code, and ran the checks.</footer>
+</body>
+</html>

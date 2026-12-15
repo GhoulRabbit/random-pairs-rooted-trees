@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the version of the paper you used."
+type: generic
+title: "Two random generators in the iterated wreath power of a cyclic group of prime order"
+authors:
+  - family-names: "Nie"
+    given-names: "Zirun"
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-16"
+url: "https://ghoulrabbit.github.io/random-pairs-rooted-trees/"
+repository-code: "https://github.com/GhoulRabbit/random-pairs-rooted-trees"
+preferred-citation:
+  type: unpublished
+  title: "Two random generators in the iterated wreath power of a cyclic group of prime order"
+  authors:
+    - family-names: "Nie"
+      given-names: "Zirun"
+  year: 2026
+  version: "1.0"
+  url: "https://ghoulrabbit.github.io/random-pairs-rooted-trees/paper.pdf"

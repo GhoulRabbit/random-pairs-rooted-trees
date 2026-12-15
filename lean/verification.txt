@@ -1,0 +1,88 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+All local modules rebuilt in an empty object directory.
+Dependency and toolchain pins are in lakefile.toml and lean-toolchain.
+Compiler option: -DwarningAsError=true
+
+Adaptive.lean  SHA-256 b92a9d463a30be5f57c4cb4984ba8f2fefc890ed930b9e334bf85a21a7e15b39
+  Pair.Adaptive.transport [Classical.choice, Quot.sound, propext]
+  Pair.Adaptive.sum_square [Classical.choice, Quot.sound, propext]
+  Pair.Adaptive.dependent_returns [Classical.choice, Quot.sound, propext]
+  Pair.Adaptive.adaptive [Classical.choice, Quot.sound, propext]
+Characters.lean  SHA-256 fa0e6d89678d70d2db84ed5f63dbe95639f3ae41b730c45707cbc978db39ea7e
+  Pair.Characters.surjective_law [Classical.choice, Quot.sound, propext]
+  Pair.Characters.fiber [Classical.choice, Quot.sound, propext]
+  Pair.Characters.cover [Classical.choice, Quot.sound, propext]
+  Pair.Characters.marked [Classical.choice, Quot.sound, propext]
+Cycles.lean  SHA-256 357118f62938d6f3197fb27516831f6f70475fbc68a6d16b9c47e04b224b34f2
+  Pair.Cycles.central_count [Classical.choice, Quot.sound, propext]
+  Pair.Cycles.central_conjugate [Classical.choice, Quot.sound, propext]
+  Pair.Cycles.repeat_return [propext]
+  Pair.Cycles.common_power [propext]
+  Pair.Cycles.orbit_action []
+Foreign.lean  SHA-256 ac3d7a9978bca0ca76876d24efdab2b2a636dab3f6305f93ab0ed90774632ddb
+  Pair.Foreign.power_label [Quot.sound, propext]
+  Pair.Foreign.fixed_action [Quot.sound, propext]
+  Pair.Foreign.return_section [Classical.choice, Quot.sound, propext]
+  Pair.Foreign.path_eq [propext]
+  Pair.Foreign.path_law [Classical.choice, Quot.sound, propext]
+  Pair.Foreign.uniform_return [Classical.choice, Quot.sound, propext]
+Lift.lean  SHA-256 bb7a5c55fdf9c84652babd3d201d6602fa55813d486b5b0b7fdde0f28c46221e
+  Pair.Lift.dependent [Classical.choice, Quot.sound, propext]
+  Pair.Lift.prescribe [Classical.choice, Quot.sound, propext]
+  Pair.Lift.bound_image [Classical.choice, Quot.sound, propext]
+  Pair.Lift.failure_counts [Classical.choice, Quot.sound, propext]
+  Pair.Lift.sharp_lift [Classical.choice, Quot.sound, propext]
+Potential.lean  SHA-256 112dbbf7dd21cbb060d77775e36ff5213ece3040335c34047541c47fc51c8f23
+  Pair.Potential.cost [Classical.choice, Quot.sound, propext]
+  Pair.Potential.sharp [Classical.choice, Quot.sound, propext]
+  Pair.Potential.row [Classical.choice, Quot.sound, propext]
+  Pair.Potential.conditional [Classical.choice, Quot.sound, propext]
+  Pair.Potential.progress [Classical.choice, Quot.sound, propext]
+  Pair.Potential.many_columns [Classical.choice, Quot.sound, propext]
+  Pair.Potential.generation_loss [Classical.choice, Quot.sound, propext]
+RankGrowth.lean  SHA-256 87834342325dd7fe8e139038f8dcaf16100c12cfa7073a9d7758037f4c91f9e3
+  Pair.Rank.small_chance [Classical.choice, Quot.sound, propext]
+  Pair.Rank.contraction [Classical.choice, Quot.sound, propext]
+  Pair.Rank.high_rank [Classical.choice, Quot.sound, propext]
+  Pair.Rank.envelope [Classical.choice, Quot.sound, propext]
+Root.lean  SHA-256 338c367889d95c375c04d9e49c747ff72c6f4ce104accdf6e13c3dc0ba943fe5
+  Pair.Root.conjugated_label [Quot.sound, propext]
+  Pair.Root.power_top [Quot.sound, propext]
+  Pair.Root.return_balanced [Classical.choice, Quot.sound, propext]
+  Pair.Root.entire_column [Classical.choice, Quot.sound, propext]
+  Pair.Root.exact_pair [Classical.choice, Quot.sound, propext]
+  Pair.Root.joint_law [Classical.choice, Quot.sound, propext]
+SectionLaw.lean  SHA-256 f8181b141f767bdd7fb2506d1b53296b8912eb6b52dcbbd0496cb29bff6ecc81
+  Pair.Sections.Wr.ext [propext]
+  Pair.Sections.wreath_pgroup [Classical.choice, Quot.sound, propext]
+  Pair.Sections.section_permutation [Classical.choice, Quot.sound, propext]
+ShortShifts.lean  SHA-256 2f672a9e902f4c7e49255df5fe6a1c3744761d08e68f249d554479ed8b4f7ce7
+  Pair.Shifts.many [Quot.sound, propext]
+  Pair.Shifts.refine_steps [Quot.sound, propext]
+  Pair.Shifts.split_shift [Classical.choice, Quot.sound, propext]
+  Pair.Shifts.no_shortcut [Classical.choice, Quot.sound, propext]
+  Pair.Shifts.disjoint [Classical.choice, Quot.sound, propext]
+Substitution.lean  SHA-256 32f04b19e3ca56a5887a05ec8951388195eac5bf3a8ec17753767d1e20d86bca
+  Pair.Substitution.project [propext]
+  Pair.Substitution.translate [propext]
+  Pair.Substitution.quotient_smaller [Classical.choice, Quot.sound, propext]
+  Pair.Substitution.injective_aux [Classical.choice, Quot.sound, propext]
+  Pair.Substitution.permutation [Classical.choice, Quot.sound, propext]
+  Pair.Substitution.fixed_top [Classical.choice, Quot.sound, propext]
+Triangular.lean  SHA-256 915232747e0f59341816c5bf11e677b4255952e044475b9c9f35d792e0a7e402
+  Pair.Triangular.count_by_commutator [Classical.choice, Quot.sound, propext]
+  Pair.Triangular.one_point [Classical.choice, Quot.sound, propext]
+  Pair.Triangular.add_point [Classical.choice, Quot.sound, propext]
+  Pair.Triangular.add_block [Classical.choice, Quot.sound, propext]
+  Pair.Triangular.step [Classical.choice, Quot.sound, propext]
+  Pair.Triangular.block_bound [Classical.choice, Quot.sound, propext]
+Uniform.lean  SHA-256 13991e8a946407a9ae4f6ab87339dd6f5273625b25c2b2711981c8c2049c1bca
+  Pair.Laws.compose [Quot.sound]
+  Pair.Laws.of_bijection [Classical.choice, Quot.sound]
+  Pair.Laws.fibers [Classical.choice, Quot.sound, propext]
+  Pair.Laws.pivots [Classical.choice, Quot.sound, propext]
+  Pair.Laws.first_label [Classical.choice, Quot.sound, propext]
+  Pair.Laws.return_law [Classical.choice, Quot.sound, propext]
+
+13 local modules passed.
+Exit status 0.
