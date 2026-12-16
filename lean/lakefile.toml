@@ -1,5 +1,5 @@
 name = "random_pair"
-version = "1.0.0"
+version = "2.0.0"
 defaultTargets = ["RandomPair"]
 
 [leanOptions]
@@ -13,17 +13,25 @@ rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
 [[lean_lib]]
 name = "RandomPair"
 roots = [
-  "Adaptive",
-  "Characters",
-  "Cycles",
-  "Foreign",
-  "Lift",
-  "Potential",
-  "RankGrowth",
-  "Root",
-  "SectionLaw",
-  "ShortShifts",
-  "Substitution",
-  "Triangular",
-  "Uniform"
+  "CompactTree",
+  "CountingFactors",
+  "CyclicConclusion",
+  "Density",
+  "Digits",
+  "DisjointBrackets",
+  "FiberMass",
+  "HausdorffProof",
+  "Intersections",
+  "Isolation",
+  "LevelMass",
+  "Orders",
+  "PolynomialTail",
+  "Restriction",
+  "Topology",
+  "TreeCover",
+  "TreeLower",
+  "TreeMetric",
+  "TreePair",
+  "TreeScale"
 ]
+

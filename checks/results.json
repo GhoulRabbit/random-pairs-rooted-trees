@@ -1,0 +1,358 @@
+{
+  "layers": {
+    "222": {
+      "classes_by_first_movement": {
+        "1": 5,
+        "2": 9,
+        "3": 5
+      },
+      "derived_orders": [
+        16,
+        4,
+        1,
+        1
+      ],
+      "order": 128
+    },
+    "2222": {
+      "classes_by_first_movement": {
+        "1": 20,
+        "2": 90,
+        "3": 99,
+        "4": 20
+      },
+      "derived_orders": [
+        2048,
+        256,
+        16,
+        1,
+        1
+      ],
+      "order": 32768
+    },
+    "22S": {
+      "classes_by_first_movement": {
+        "1": 9,
+        "2": 24,
+        "3": 20
+      },
+      "derived_orders": [
+        1296,
+        324,
+        81,
+        1
+      ],
+      "order": 10368
+    },
+    "23": {
+      "classes_by_first_movement": {
+        "1": 3,
+        "2": 5
+      },
+      "derived_orders": [
+        3,
+        1,
+        1
+      ],
+      "order": 18
+    },
+    "232": {
+      "classes_by_first_movement": {
+        "1": 8,
+        "2": 26,
+        "3": 9
+      },
+      "derived_orders": [
+        96,
+        16,
+        1,
+        1
+      ],
+      "order": 1152
+    },
+    "2D": {
+      "classes_by_first_movement": {
+        "1": 5,
+        "2": 14
+      },
+      "derived_orders": [
+        16,
+        4,
+        1
+      ],
+      "order": 128
+    },
+    "2S": {
+      "classes_by_first_movement": {
+        "1": 3,
+        "2": 5
+      },
+      "derived_orders": [
+        18,
+        9,
+        1
+      ],
+      "order": 72
+    },
+    "2V": {
+      "classes_by_first_movement": {
+        "1": 4,
+        "2": 9
+      },
+      "derived_orders": [
+        4,
+        1,
+        1
+      ],
+      "order": 32
+    },
+    "32": {
+      "classes_by_first_movement": {
+        "1": 4,
+        "2": 3
+      },
+      "derived_orders": [
+        4,
+        1,
+        1
+      ],
+      "order": 24
+    },
+    "322": {
+      "classes_by_first_movement": {
+        "1": 10,
+        "2": 34,
+        "3": 10
+      },
+      "derived_orders": [
+        128,
+        8,
+        1,
+        1
+      ],
+      "order": 1536
+    },
+    "D2": {
+      "classes_by_first_movement": {
+        "1": 14,
+        "2": 5
+      },
+      "derived_orders": [
+        16,
+        1,
+        1
+      ],
+      "order": 128
+    },
+    "S2": {
+      "classes_by_first_movement": {
+        "1": 6,
+        "2": 3
+      },
+      "derived_orders": [
+        12,
+        1,
+        1
+      ],
+      "order": 48
+    },
+    "S22": {
+      "classes_by_first_movement": {
+        "1": 30,
+        "2": 25,
+        "3": 9
+      },
+      "derived_orders": [
+        384,
+        8,
+        1,
+        1
+      ],
+      "order": 3072
+    },
+    "V2": {
+      "classes_by_first_movement": {
+        "1": 9,
+        "2": 6
+      },
+      "derived_orders": [
+        8,
+        1,
+        1
+      ],
+      "order": 64
+    }
+  },
+  "pairs": {
+    "22": {
+      "distinct_partitions": 4,
+      "index_counts": {
+        "1": 24,
+        "2": 24,
+        "4": 15,
+        "8": 1
+      },
+      "pairs": 64,
+      "short_orbits_or_path_lengths": {
+        "0": 90,
+        "2": 48
+      }
+    },
+    "222": {
+      "distinct_partitions": 10,
+      "index_counts": {
+        "2": 4608,
+        "4": 3456,
+        "8": 3168,
+        "16": 3816,
+        "32": 1206,
+        "64": 129,
+        "128": 1
+      },
+      "pairs": 16384,
+      "short_orbits_or_path_lengths": {
+        "0": 30000,
+        "2": 37632
+      }
+    },
+    "23": {
+      "distinct_partitions": 5,
+      "index_counts": {
+        "1": 144,
+        "2": 48,
+        "3": 90,
+        "6": 32,
+        "9": 9,
+        "18": 1
+      },
+      "pairs": 324,
+      "short_orbits_or_path_lengths": {
+        "0": 909,
+        "2": 288
+      }
+    },
+    "2D": {
+      "distinct_partitions": 10,
+      "index_counts": {
+        "2": 4608,
+        "4": 3456,
+        "8": 3168,
+        "16": 3816,
+        "32": 1206,
+        "64": 129,
+        "128": 1
+      },
+      "pairs": 16384,
+      "short_orbits_or_path_lengths": {
+        "0": 46896,
+        "2": 20736
+      }
+    },
+    "2S": {
+      "distinct_partitions": 9,
+      "index_counts": {
+        "1": 1728,
+        "2": 1296,
+        "4": 576,
+        "6": 432,
+        "8": 48,
+        "9": 216,
+        "12": 576,
+        "18": 216,
+        "24": 32,
+        "36": 63,
+        "72": 1
+      },
+      "pairs": 5184,
+      "short_orbits_or_path_lengths": {
+        "0": 8442,
+        "2": 4032
+      }
+    },
+    "2V": {
+      "distinct_partitions": 7,
+      "index_counts": {
+        "2": 288,
+        "4": 360,
+        "8": 318,
+        "16": 57,
+        "32": 1
+      },
+      "pairs": 1024,
+      "short_orbits_or_path_lengths": {
+        "0": 3648,
+        "2": 1728
+      }
+    },
+    "32": {
+      "distinct_partitions": 6,
+      "index_counts": {
+        "1": 288,
+        "2": 96,
+        "4": 96,
+        "6": 42,
+        "8": 32,
+        "12": 21,
+        "24": 1
+      },
+      "pairs": 576,
+      "short_orbits_or_path_lengths": {
+        "0": 944,
+        "3": 960
+      }
+    },
+    "D2": {
+      "distinct_partitions": 10,
+      "index_counts": {
+        "2": 4608,
+        "4": 3456,
+        "8": 3168,
+        "16": 3816,
+        "32": 1206,
+        "64": 129,
+        "128": 1
+      },
+      "pairs": 16384,
+      "short_orbits_or_path_lengths": {
+        "0": 54576,
+        "2": 6144,
+        "4": 6912
+      }
+    },
+    "S2": {
+      "distinct_partitions": 8,
+      "index_counts": {
+        "1": 432,
+        "2": 720,
+        "4": 240,
+        "6": 360,
+        "8": 240,
+        "12": 222,
+        "16": 32,
+        "24": 57,
+        "48": 1
+      },
+      "pairs": 2304,
+      "short_orbits_or_path_lengths": {
+        "0": 3824,
+        "2": 1440,
+        "3": 1104
+      }
+    },
+    "V2": {
+      "distinct_partitions": 8,
+      "index_counts": {
+        "2": 1152,
+        "4": 864,
+        "8": 1416,
+        "16": 582,
+        "32": 81,
+        "64": 1
+      },
+      "pairs": 4096,
+      "short_orbits_or_path_lengths": {
+        "0": 18960
+      }
+    }
+  }
+}

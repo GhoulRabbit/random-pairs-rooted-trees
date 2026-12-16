@@ -32,7 +32,7 @@ def main():
     if not any((p / "Mathlib").is_dir() for p in external):
         parser.error("Run with lake env, or put the pinned mathlib build on LEAN_PATH.")
     checked = {}
-    with tempfile.TemporaryDirectory(prefix="pair-lean-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="subgroup-lean-") as tmp:
         environment = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, [tmp, *external])))
 
         def compile_one(name):
@@ -51,6 +51,13 @@ def main():
             audits.extend(t + " []" for t in re.findall(r"'([^']+)' does not depend on any axioms", proc.stdout))
             if len(audits) != len(re.findall(r"^#print axioms\s", path.read_text(encoding="utf-8"), re.M)) or not audits:
                 raise RuntimeError("Missing axiom audit for " + name + "\n" + proc.stdout)
+            source = path.read_text(encoding="utf-8")
+            declared = re.findall(r"^(?:@\[simp\] )?theorem\s+(\S+)", source, re.M)
+            expected = re.findall(r"^#print axioms\s+(\S+)", source, re.M)
+            names = [entry.split()[0] for entry in audits]
+            if sorted(names) != sorted(expected) or sorted(declared) != sorted(
+                    nm.split(".", 1)[-1] for nm in names):
+                raise RuntimeError("Not every theorem was checked in " + name)
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             return [path.name + "  SHA-256 " + digest, *("  " + a for a in audits)]
 
