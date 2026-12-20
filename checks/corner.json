@@ -1,0 +1,82 @@
+{
+  "corners": [
+    {
+      "defect": {
+        "nonzero defect": 77,
+        "zero defect": 23
+      },
+      "h": 1,
+      "image_dimension": 2,
+      "last_dimension": 1,
+      "p": 2,
+      "relation_dimension": 1,
+      "tests": 100
+    },
+    {
+      "defect": {
+        "nonzero defect": 63,
+        "zero defect": 37
+      },
+      "h": 1,
+      "image_dimension": 3,
+      "last_dimension": 1,
+      "p": 3,
+      "relation_dimension": 1,
+      "tests": 100
+    },
+    {
+      "defect": {
+        "nonzero defect": 44,
+        "zero defect": 36
+      },
+      "h": 1,
+      "image_dimension": 5,
+      "last_dimension": 1,
+      "p": 5,
+      "relation_dimension": 1,
+      "tests": 80
+    },
+    {
+      "defect": {
+        "nonzero defect": 70,
+        "zero defect": 38
+      },
+      "h": 2,
+      "image_dimension": 6,
+      "last_dimension": 5,
+      "p": 2,
+      "relation_dimension": 6,
+      "tests": 108
+    },
+    {
+      "defect": {
+        "nonzero defect": 39,
+        "zero defect": 40
+      },
+      "h": 2,
+      "image_dimension": 21,
+      "last_dimension": 18,
+      "p": 3,
+      "relation_dimension": 19,
+      "tests": 79
+    },
+    {
+      "defect": {
+        "nonzero defect": 45,
+        "zero defect": 35
+      },
+      "h": 3,
+      "image_dimension": 22,
+      "last_dimension": 31,
+      "p": 2,
+      "relation_dimension": 39,
+      "tests": 80
+    }
+  ],
+  "derived": {
+    "criterion": 5,
+    "proper": 4,
+    "subgroups": 389
+  },
+  "ring_matrices": 20203
+}

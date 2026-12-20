@@ -10,6 +10,24 @@ import tempfile
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 
 
+def declarations(source):
+    ctx = []
+    result = []
+    for line in source.splitlines():
+        if line.startswith('namespace '):
+            ctx.append(line.split()[1])
+        elif line == 'section' or line.startswith('section '):
+            ctx.append('')
+        elif line == 'end' or line.startswith('end '):
+            ctx.pop()
+        decl = re.match(r'^(?:@\[[^]]+\] )?(?:theorem|lemma)\s+(\S+)', line)
+        if decl:
+            result.append('.'.join([s for s in ctx if s]+[decl.group(1)]))
+    if ctx:
+        raise RuntimeError('unclosed scope')
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lean", default="lean")
@@ -32,7 +50,7 @@ def main():
     if not any((p / "Mathlib").is_dir() for p in external):
         parser.error("Run with lake env, or put the pinned mathlib build on LEAN_PATH.")
     checked = {}
-    with tempfile.TemporaryDirectory(prefix="subgroup-lean-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="wreath-rank-lean-") as tmp:
         environment = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, [tmp, *external])))
 
         def compile_one(name):
@@ -52,11 +70,10 @@ def main():
             if len(audits) != len(re.findall(r"^#print axioms\s", path.read_text(encoding="utf-8"), re.M)) or not audits:
                 raise RuntimeError("Missing axiom audit for " + name + "\n" + proc.stdout)
             source = path.read_text(encoding="utf-8")
-            declared = re.findall(r"^(?:@\[simp\] )?theorem\s+(\S+)", source, re.M)
+            declared = declarations(source)
             expected = re.findall(r"^#print axioms\s+(\S+)", source, re.M)
             names = [entry.split()[0] for entry in audits]
-            if sorted(names) != sorted(expected) or sorted(declared) != sorted(
-                    nm.split(".", 1)[-1] for nm in names):
+            if sorted(names) != sorted(expected) or sorted(declared) != sorted(names) or not declared:
                 raise RuntimeError("Not every theorem was checked in " + name)
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             return [path.name + "  SHA-256 " + digest, *("  " + a for a in audits)]

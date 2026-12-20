@@ -112,6 +112,142 @@ TreeScale.lean  SHA-256 fd9ac2a817632cef276a881aa842c91c536d3715246bf2c413c8ccc8
   Alternating.log_card_view [Classical.choice, Quot.sound, propext]
   Alternating.lower_ball [Classical.choice, Quot.sound, propext]
   Alternating.upper_ball [Classical.choice, Quot.sound, propext]
+WbFactor.lean  SHA-256 c63a6ddadd423b356804ad827f35cbf686d3cc78f9a68a45672331ab86e6b291
+  WeakBranch.ev_append [propext]
+  WeakBranch.pow_word [propext]
+  WeakBranch.positive_image [Classical.choice, Quot.sound, propext]
+  WeakBranch.generated_closed [Classical.choice, Quot.sound, propext]
+  WeakBranch.generated_minimal [Classical.choice, Quot.sound, propext]
+  WeakBranch.positive_dense [Classical.choice, Quot.sound, propext]
+  WeakBranch.word_factor [Classical.choice, Quot.sound, propext]
+  WeakBranch.OpenFibres.continuous [Classical.choice, Quot.sound, propext]
+  WeakBranch.generator_ext [Classical.choice, Quot.sound, propext]
+WbWords.lean  SHA-256 709bf8bdeaf747ed1650b54b4c7a81e69b324f6ed6a98e42bbd2d2b46daf8a4f
+  WeakBranch.scan_add [Quot.sound, propext]
+  WeakBranch.scan_neg [Quot.sound, propext]
+  WeakBranch.scan_mul [Quot.sound, propext]
+  WeakBranch.scan_sum [Classical.choice, Quot.sound, propext]
+  WeakBranch.Traced.const [Quot.sound, propext]
+  WeakBranch.Traced.scanned [Quot.sound, propext]
+  WeakBranch.Traced.summed [Classical.choice, Quot.sound, propext]
+  WeakBranch.Traced.finite_test [Quot.sound, propext]
+  WeakBranch.good_shift [Classical.choice, Quot.sound, propext]
+  WeakBranch.telescope [Classical.choice, Quot.sound, propext]
+  WeakBranch.good_of_invariant [Classical.choice, Quot.sound, propext]
+  WeakBranch.all_good [Classical.choice, Quot.sound, propext]
+  WeakBranch.support_separation [Classical.choice, Quot.sound, propext]
+  WeakBranch.finite_p_separation [Classical.choice, Quot.sound, propext]
+WpColor.lean  SHA-256 187b9719117268928b6017c3f3b6f1c2930d6168f6f966e264a0469749cef095
+  Odometer.Frame.color [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Boundary.uniform [Classical.choice, Quot.sound, propext]
+WpDecorate.lean  SHA-256 e590a6b1045bcabf12106e20ba3d04df8990b436b43fa746e41e96208935f73b
+  Odometer.Frame.count_at [Quot.sound, propext]
+  Odometer.Frame.count_absent [Quot.sound, propext]
+  Odometer.Frame.decorated_counts [Quot.sound, propext]
+  Odometer.Frame.edge_identity [Quot.sound, propext]
+  Odometer.Frame.decorated_evaluation [Quot.sound, propext]
+  Odometer.Frame.marked_walk [Classical.choice, Quot.sound, propext]
+WpExtension.lean  SHA-256 7f7089dd531ebb48215533cb6b5e06fb8c8b7e271050943e42d0086dad184d28
+  WeakBranch.graph_injective [Classical.choice, Quot.sound, propext]
+  WeakBranch.compatible_extension [Classical.choice, Quot.sound, propext]
+  WeakBranch.compact_extension [Classical.choice, Quot.sound, propext]
+WpLocalized.lean  SHA-256 8bd194dd8f0219f90cf65301adbb0074d33763b43b8c84e88185f23600418fe4
+  Odometer.Frame.Above.refl [Quot.sound, propext]
+  Odometer.Frame.Above.trans [Quot.sound, propext]
+  Odometer.Frame.Here.known [Quot.sound, propext]
+  Odometer.Frame.Here.up [Quot.sound, propext]
+  Odometer.Frame.Here.const [Quot.sound, propext]
+  Odometer.Frame.Here.sub [Quot.sound, propext]
+  Odometer.Frame.Here.sum [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Here.times [Quot.sound, propext]
+  Odometer.Frame.Here.scanned [Quot.sound, propext]
+  Odometer.Frame.local_recover [Quot.sound, propext]
+WpOdometer.lean  SHA-256 7d3367d7c9ba682b3ca8f20a076ac058d60e74194a68a593218c3e76eb55cae0
+  Odometer.Frame.Carry.increment [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.odometer_primitive [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.odometer_scans [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.odometer_extension [Classical.choice, Quot.sound, propext]
+WpPortrait.lean  SHA-256 601fa2b2e77e739b98ece2510e42bb6ea3fe03e908697d013437e73de56a855c
+  Odometer.Frame.Portrait.cocycle [Quot.sound, propext]
+  Odometer.Frame.Portrait.unit [Quot.sound, propext]
+  Odometer.Frame.Portrait.localized [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.local_scans [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.separates [Classical.choice, Quot.sound, propext]
+WpProbability.lean  SHA-256 adffd9b85d9f920f7fb4369918682134a658b6fee68685bc2362e9da1a7d5ef6
+  Odometer.Frame.Portrait.hits [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.supplies [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.almost_sure_product [Classical.choice, Quot.sound, propext]
+WpProduct.lean  SHA-256 9d4ded42e3bdae845ff70de724739cfac591668ebe4ba243f7754ddf463af3d8
+  Odometer.Frame.span_product [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.free_product [Classical.choice, Quot.sound, propext]
+WpRead.lean  SHA-256 ed4d945565101911d559f1f1942226e3c653d1d6d01c89c17c720a12e31e7b0e
+  Odometer.Frame.at_nil [Quot.sound, propext]
+  Odometer.Frame.at_cons [Quot.sound, propext]
+  Odometer.Frame.Known.sub [Quot.sound, propext]
+  Odometer.Frame.Known.sum [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Reads.mono [Quot.sound, propext]
+  Odometer.Frame.Known.level [Quot.sound, propext]
+  Odometer.Frame.Scans.pass [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.counts [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.finite_target [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.extends_finite [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.extends_compact [Classical.choice, Quot.sound, propext]
+WpRepeat.lean  SHA-256 940cf3c399a13e2a037e038f0c6f24fdaa4249ecfb0718eaebb9b5e6bce7c97f
+  Odometer.Frame.Portrait.determined [Quot.sound, propext]
+  Odometer.Frame.Portrait.closed_agreement [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.recur [Classical.choice, Quot.sound, propext]
+WpRowSpan.lean  SHA-256 df1f6d54d272a12eb435b6f3621c65efc570b354767fde74260ee3d8fa167006
+  Odometer.Frame.Portrait.span_le [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.span_of_pair [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.Portrait.span_scans [Classical.choice, Quot.sound, propext]
+WpSignature.lean  SHA-256 1b58f2b54ca6e0ad0fe7e76a7684b6d4c60a712549eee6bee20d2ff6c52979d6
+  Odometer.Frame.Signature.recover [Quot.sound, propext]
+  Odometer.Frame.Signature.scans [Quot.sound, propext]
+  Odometer.Frame.LevelNull.finite [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.primitive_scans [Classical.choice, Quot.sound, propext]
+  Odometer.Frame.all_scans [Classical.choice, Quot.sound, propext]
+WrCocycle.lean  SHA-256 6c2be07a415682115b3a40d8b32c65b3db59dc818cd47b5e295a2850e9ee1dec
+  WreathRank.same [Classical.choice, Quot.sound, propext]
+  WreathRank.encoded [Classical.choice, Quot.sound, propext]
+  WreathRank.at_letter [Classical.choice, Quot.sound, propext]
+  WreathRank.faithful [Classical.choice, Quot.sound, propext]
+  WreathRank.dimension [Classical.choice, Quot.sound, propext]
+WrCorrespondence.lean  SHA-256 3343c561bccb94098d54b939e34bf8dffcc4544488139ea978bf24b1991a244d
+  WreathRank.zero_at_one [Classical.choice, Quot.sound, propext]
+  WreathRank.read_cocycle [Classical.choice, Quot.sound, propext]
+  WreathRank.annihilates [Classical.choice, Quot.sound, propext]
+  WreathRank.correspondence [Classical.choice, Quot.sound, propext]
+  WreathRank.exact_dimension [Classical.choice, Quot.sound, propext]
+WrDerivative.lean  SHA-256 862474690a288b129d86998ac04e63ecca5a949604ce4e052ace83cc4439d458
+  WreathRank.join [propext]
+  WreathRank.member [Quot.sound, propext]
+  WreathRank.prefix_difference [Quot.sound, propext]
+  WreathRank.all_differences [Classical.choice, Quot.sound, propext]
+  WreathRank.incidence [Classical.choice, Quot.sound, propext]
+WrDiagonal.lean  SHA-256 6eb79ca6255ab7ecbc932cb6835b99df3883e06e7abb9ceaea11cd64f77bab61
+  WreathRank.coordinate_span [Classical.choice, Quot.sound, propext]
+  WreathRank.diagonal_bound [Classical.choice, Quot.sound, propext]
+WrEnvelope.lean  SHA-256 b7144936ba9bca16d40cdd7289c8f3e99d856f6d7f24f46801b853069fb6f8b8
+  WreathRank.clipped_upper [Classical.choice, Quot.sound, propext]
+  WreathRank.clipped_attained [Classical.choice, Quot.sound, propext]
+  WreathRank.exact_envelope [Classical.choice, Quot.sound, propext]
+WrFlag.lean  SHA-256 7af9e4bc4c426b9eb23811cdf03b9940e6f0c8bd5a7151a074b0ab1fb31e1929
+  WreathRank.descend [Classical.choice, Quot.sound, propext]
+  WreathRank.flag_detection [Classical.choice, Quot.sound, propext]
+WrFunctions.lean  SHA-256 f3eb9b5f361434bcd6cff15e2266c56061207d6d358fb67dfda1c1a2c9aabccb
+  WreathRank.generators_ext [Classical.choice, Quot.sound, propext]
+  WreathRank.difference [Classical.choice, Quot.sound, propext]
+  WreathRank.primitive_mem [Classical.choice, Quot.sound, propext]
+  WreathRank.prim_injective [Classical.choice, Quot.sound, propext]
+  WreathRank.integrate [Classical.choice, Quot.sound, propext]
+  WreathRank.functions_equiv [Classical.choice, Quot.sound, propext]
+  WreathRank.functions_dimension [Classical.choice, Quot.sound, propext]
+WrIncidence.lean  SHA-256 bd9f0708eaf0ae4e20f061474eb64b0c202a248cc923100d10dcefbe5bc959f8
+  WreathRank.unit_edge [Classical.choice, Quot.sound, propext]
+  WreathRank.spanning [Classical.choice, Quot.sound, propext]
+  WreathRank.cycle_bound [Classical.choice, Quot.sound, propext]
+WrProbe.lean  SHA-256 0a07423580c20189874410ea8818007da28dcac440493340958fed6dcf7ca149
+  WreathRank.probe_bound [Classical.choice, Quot.sound, propext]
 
-20 local modules passed.
+43 local modules passed.
 Exit status 0.

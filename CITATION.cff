@@ -6,8 +6,8 @@ authors:
   - family-names: "Nie"
     given-names: "Zirun"
     affiliation: "Qiuzhen College, Tsinghua University"
-version: "2.0"
-date-released: "2026-12-16"
+version: "3.0"
+date-released: "2026-12-20"
 url: "https://ghoulrabbit.github.io/random-pairs-rooted-trees/"
 repository-code: "https://github.com/GhoulRabbit/random-pairs-rooted-trees"
 preferred-citation:
@@ -17,5 +17,5 @@ preferred-citation:
     - family-names: "Nie"
       given-names: "Zirun"
   year: 2026
-  version: "2.0"
-  url: "https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/v2.0"
+  version: "3.0"
+  url: "https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/v3.0"

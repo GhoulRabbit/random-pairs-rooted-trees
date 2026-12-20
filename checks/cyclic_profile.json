@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 8,
+        "independent cocycle systems": 8,
+        "label rank tests": 20,
+        "ordered tuples covered": 4,
+        "top presentations": 8,
+        "tuples up to conjugation": 4
+      },
+      "depth": 1,
+      "generators": 2,
+      "prime": 2
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 84,
+        "independent cocycle systems": 28,
+        "label rank tests": 196,
+        "ordered tuples covered": 64,
+        "top presentations": 84,
+        "tuples up to conjugation": 28
+      },
+      "depth": 2,
+      "generators": 2,
+      "prime": 2
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 528,
+        "independent cocycle systems": 176,
+        "label rank tests": 1232,
+        "ordered tuples covered": 512,
+        "top presentations": 528,
+        "tuples up to conjugation": 176
+      },
+      "depth": 2,
+      "generators": 3,
+      "prime": 2
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 2848,
+        "independent cocycle systems": 460,
+        "label rank tests": 5696,
+        "ordered tuples covered": 16384,
+        "top presentations": 2848,
+        "tuples up to conjugation": 712
+      },
+      "depth": 3,
+      "generators": 2,
+      "prime": 2
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 18,
+        "independent cocycle systems": 18,
+        "label rank tests": 54,
+        "ordered tuples covered": 9,
+        "top presentations": 18,
+        "tuples up to conjugation": 9
+      },
+      "depth": 1,
+      "generators": 2,
+      "prime": 3
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 1539,
+        "independent cocycle systems": 321,
+        "label rank tests": 3591,
+        "ordered tuples covered": 6561,
+        "top presentations": 1539,
+        "tuples up to conjugation": 513
+      },
+      "depth": 2,
+      "generators": 2,
+      "prime": 3
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 50,
+        "independent cocycle systems": 50,
+        "label rank tests": 150,
+        "ordered tuples covered": 25,
+        "top presentations": 50,
+        "tuples up to conjugation": 25
+      },
+      "depth": 1,
+      "generators": 2,
+      "prime": 5
+    },
+    {
+      "counts": {
+        "cuts checked by kernel enumeration": 250,
+        "independent cocycle systems": 250,
+        "label rank tests": 750,
+        "ordered tuples covered": 125,
+        "top presentations": 250,
+        "tuples up to conjugation": 125
+      },
+      "depth": 1,
+      "generators": 3,
+      "prime": 5
+    }
+  ],
+  "summary": {
+    "cuts checked by kernel enumeration": 5325,
+    "independent cocycle systems": 1311,
+    "label rank tests": 11689,
+    "ordered tuples covered": 23684,
+    "top presentations": 5325,
+    "tuples up to conjugation": 1592
+  }
+}

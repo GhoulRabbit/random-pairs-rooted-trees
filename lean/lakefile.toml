@@ -1,5 +1,5 @@
 name = "random_pair"
-version = "2.0.0"
+version = "3.0.0"
 defaultTargets = ["RandomPair"]
 
 [leanOptions]
@@ -32,6 +32,28 @@ roots = [
   "TreeLower",
   "TreeMetric",
   "TreePair",
-  "TreeScale"
+  "TreeScale",
+  "WbFactor",
+  "WbWords",
+  "WpColor",
+  "WpDecorate",
+  "WpExtension",
+  "WpLocalized",
+  "WpOdometer",
+  "WpPortrait",
+  "WpProbability",
+  "WpProduct",
+  "WpRead",
+  "WpRepeat",
+  "WpRowSpan",
+  "WpSignature",
+  "WrCocycle",
+  "WrCorrespondence",
+  "WrDerivative",
+  "WrDiagonal",
+  "WrEnvelope",
+  "WrFlag",
+  "WrFunctions",
+  "WrIncidence",
+  "WrProbe"
 ]
-
