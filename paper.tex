@@ -54,7 +54,7 @@
 \noindent\textbf{Abstract.}
 A random pair of automorphisms of the binary rooted tree loses a quadratic number of bits at depth $n$. We determine the leading term. For prime cyclic local groups it oscillates with $\log_p n$, and its random multiplier is the eventual number of vertex orbits. Prescribing the first generator to be the adding machine gives the least possible leading term. The estimate is uniform in the number of generators, including the transition from quadratic to linear loss. For $k\ge C_p(1+\log n)^3$ generators we give the exact minimum at depth $n$. At each change of slope the fluctuations have a discrete limiting law. The calculation rests on identifying the constraints on relation derivatives as products of shift sums in sibling subtrees. We also prove that a prescribed finitely generated pro-$p$ group acting freely on the boundary and independent Haar elements generate their free pro-$p$ product almost surely. In particular the binary adding machine belongs to a free pro-$2$ group of rank two and full dimension, answering a question of Sidki recorded by Abért. For arbitrary transitive local groups of bounded degree we give matching order bounds in terms of the number of nonperfect levels.
 
-\section{The cost of a bounded number of generators}\label{intro}
+\section{Generation bounds for groups acting on rooted trees}\label{intro}
 At the first $n$ levels of the binary tree, the full automorphism group has order $2^{2^n-1}$. Summing the local swaps separately on each level gives a quotient of order $2^n$. Thus two generators miss at least $n-2$ bits. There is a better place to use the same observation. For $n\ge2$ go down to the last level with at most $n/2$ vertices. There are more than $n/4$ vertices there. At each vertex the stabilizer in the free group on the two generators has rank at most $1+n/2$. Its section still has to account for nearly $n$ independent level sums. These losses occur in separate factors of the level kernel. Together they cost order $n^2$ bits.
 
 Our first theorem gives a matching upper bound for a random pair. For a general sequence the role of $n$ is played by the number of levels that contribute a nontrivial abelian quotient. Arbitrarily long runs of perfect groups between such levels cost nothing in the order of the bound.
@@ -164,7 +164,7 @@ For local translations of $\mathbb F_p$, $p$ prime, this is the group $\Gamma(p)
 
 Bondarenko \cite[Theorem 1]{bon} and Detomi and Lucchini \cite[Theorem 1]{dl} characterized finite generation of iterated permutational wreath products under different hypotheses. For bounded degrees it is equivalent to eventual perfection. In this case the criterion of \cite[Proposition 16]{dl} also gives positive finite generation, since the multiplicities in the local groups are bounded. The question for a prescribed small number of generators is different. The first group may itself need more than two generators. We prove that two random elements almost surely generate an open subgroup topologically, and quantify the loss when even finite generation fails.
 
-\subsection*{Two difficulties with a cut}
+\subsection*{Obstructions to decomposition at a fixed depth}
 The free stabilizer at a vertex in an orbit of size $a$ has rank $1+(k-1)a$. To generate the section group with high probability one would like $a$ at least a large multiple of $(1+m)/(k-1)$. A horizontal cut chosen to make the smallest orbit this large can be very expensive elsewhere. We stop each orbit separately as soon as it reaches a threshold. An exponential bound for the total number of orbits controls the cost of this cut.
 
 The second difficulty already occurs when an automorphism interchanges two children. Its square has conjugate sections at the two children. Separate surjectivity says little about the joint image. Even pairwise surjectivity misses the relation $x_1+x_2+x_3=0$ over a finite field. We first obtain a polynomial estimate at the shallow depths where the cut is made. It lets us move a sibling set using a permutation of small support. A second permutation isolates the difference of two individual siblings. Section~\ref{sec:iso} explains how such abelian information gives exact elements in a single derived group. This last step works for arbitrary groups.
@@ -569,7 +569,7 @@ If $\bar w=\bar v$, the difference of the derivatives comes from $wv^{-1}$, and 
 Indeed $\sum_i z(g_i)(T\partial_i w)=z(\bar w)(T)$, by induction on the word, so this functional annihilates $L$. The two maps are inverse by the same identity and evaluation on single letters. Coboundaries have dimension at most $\dim U$, which gives the inequality.
 \end{proof}
 
-\subsection*{One digit at a time}
+\subsection*{Successive digit extensions}
 The extra cost of a digit is particularly transparent when $p=2$. If $S$ swaps the children, $t=S-I$ satisfies $t^2=0$. A matrix acting on children has the action on parents as its constant term. The coefficient of $t$ records which edges carried a swap. After the constant term has vanished, the next incidence equation sees only the permutation of the parents. In particular it is an equation on half as many sites.
 
 For general $p$, identify the child space with
@@ -612,7 +612,7 @@ It suffices to consider $n\ge k$. Take $h=\lceil\log_p(n/l)\rceil$ and $R=p^h$. 
 Use $R\le pn/l$.
 \end{proof}
 
-\section{How many cycles survive?}\label{sec:cohom}
+\section{Cycles realized by relation derivatives}\label{sec:cohom}
 The preceding bound would be of little use for a random tuple if many of the cycles could never occur as leading terms of relation derivatives. We bound that defect in terms of the \emph{top} index. In this section $\mathcal P(h,b)$ denotes a polynomial in $1+h,1+b$ with positive coefficients depending only on $p$. It can increase from line to line. In particular its degree stays independent of $k$. Put $r=|\mathcal O_h|$.
 
 \begin{lemma}\label{algap}
@@ -897,7 +897,7 @@ The individual last shifts add $s-a$ dimensions to $R_a^*$, by \eqref{eq:theta} 
  \dim\mathcal F_a=\dim R_a+\tau_r+s-\epsilon a+\sum_\nu\min(w_\nu,a).
 \end{equation}
 
-\subsection*{Why a smaller top cannot do better}
+\subsection*{Lower bound for smaller top groups}
 Replacing the full top by $P$ can remove constraints on relations. We show that each matrix dimension lost removes only polynomially many constraints. The estimate is uniform in the number of leaves.
 
 \begin{lemma}\label{restrict}
@@ -1131,7 +1131,7 @@ Under the sampling hypotheses of Theorem~\ref{coproduct}, almost surely we can r
 Fix $n$ and a finite topological generating list of $F$. Along a deterministic infinite subsequence of $m$ the arrays on this list are the same, since there are only finitely many possible arrays. Equality of two rows on the list gives equality on all of $F$, by \eqref{sums}, the formula for inverses and continuity. On the subsequence, every pattern on the fresh letters and sites occurs almost surely. Indeed a pattern of probability $u>0$ is missed in $M$ independent trials with probability $(1-u)^M$. Subtract a row with zero fresh entries from a row with the prescribed entries. Intersect the resulting probability-one events over $n$.
 \end{proof}
 
-\subsection*{Why the starting point matters}
+\subsection*{Dependence on the initial vertex}
 Fix a vertex $x$. Let $\mathcal M_x$ be the linear span of functions of the form
 \[
  w\longmapsto f(a(w)u),
@@ -1206,7 +1206,7 @@ The program \texttt{checks/exact.py} enumerates 62,724 ordered pairs in ten smal
 The program \texttt{checks/minimum.py} tests restriction to subgroups in 2,486 combinations of subgroup and projection, including all 576 subgroups of the binary group of height three. It tests the extra linear constraints on the last part of the relation space and compares 2,154 ranks with the bound used in \eqref{eq:eval}. The program \texttt{checks/corner.py} compares direct and reduced kernels in 547 tests, enumerates 20,203 matrices over truncated polynomial rings and tests the derived subgroup criterion on the 389 subgroups of $W_2^2$ for $p=2$. The four programs and their outputs accompany the paper.
 
 \section*{Acknowledgment}
-Zirun Nie set the research objective, requested a return to the original questions in revising earlier work and called for independent checks of the key arguments. Astra, the OpenAI Codex assistant, identified the problems, developed the proofs, wrote the paper and prepared and ran the formal and finite checks. In this revision Astra used the word-count method from \cite{branch} to study the adding machine, then derived the leading index term by counting the cycles that survive the relations at a finite level. The exact minimum required a further count of the constraints visible when only part of the last digit is retained.
+I set the research objective, requested a return to the original questions in revising earlier work and called for independent checks of the key arguments. Astra, an AI assistant from OpenAI, identified the problems, developed the proofs, wrote the paper and prepared and ran the formal and finite checks. In this revision Astra used the word-count method from \cite{branch} to study the adding machine, then derived the leading index term by counting the cycles that survive the relations at a finite level. The exact minimum required a further count of the constraints visible when only part of the last digit is retained.
 
 \begin{thebibliography}{99}
 \raggedright

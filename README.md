@@ -75,7 +75,7 @@ python -B checks/corner.py
 
 Zirun Nie set the research objective and requested independent checks. Astra, the OpenAI Codex assistant, identified the problems, developed the arguments, wrote the manuscript and prepared and ran the finite computations and Lean checks. This is a preprint.
 
-PDF SHA-256 `8696328223bb109eeba729c828448e3e89676a98dc918e822ca733e9ff1d7e92`
+PDF SHA-256 `99629f774af16f016f8a949709f189db712d6e948320088a659f475de4887a78`
 
 ## Citation and versions
 
