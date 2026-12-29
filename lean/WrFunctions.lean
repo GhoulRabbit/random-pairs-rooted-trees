@@ -111,7 +111,7 @@ variable [Finite G] [FiniteDimensional K R] {I : Type*} [Fintype I] [DecidableEq
 include sp in
 theorem functions_dimension (a : I → G) (s : G → List I) (hs : ∀ g, ev a (s g) = g) :
     finrank K (rel ρ a K) + finrank K (functions ρ K) = Fintype.card I * finrank K R + 1 := by
-  letI : Module.Free K (cocycles ρ K) := Module.Free.of_divisionRing K ↥(cocycles ρ K)
+  let : Module.Free K (cocycles ρ K) := Module.Free.of_divisionRing K ↥(cocycles ρ K)
   obtain ⟨e⟩ := functions_equiv ρ sp
   rw [← e.finrank_eq, Module.finrank_prod, Module.finrank_self,
       ← exact_dimension ρ a s hs sp]

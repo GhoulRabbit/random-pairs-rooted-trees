@@ -53,14 +53,14 @@ theorem polynomial_ae {Q : ℕ → Type*} [∀ n, Fintype (Q n)] [∀ n, Nonempt
       (summable_nat_add_iff 1).mpr (Real.summable_one_div_nat_pow.mpr (by decide : 1 < 2))
   have hm : ∑' n, μ (S n) ≠ ⊤ := by
     have h : ∑' n, μ (S n) ≤ ∑' n : ℕ, ENNReal.ofReal (1 / (n+1 : ℝ)^2) := by
-      apply ENNReal.tsum_le_tsum
+      apply tsum_le_tsum
       intro n
       simpa only [S,pow_add,← mul_assoc] using
         count_tail (π n) (hπ n) (d n) (hd n) (by positivity : 0 < C * (n+1 : ℝ)^k)
           (by positivity : 0 < (n+1 : ℝ)^2) (hav n)
     rw [← ENNReal.ofReal_tsum_of_nonneg (fun n => by positivity) hs] at h
     exact ne_top_of_le_ne_top ENNReal.ofReal_ne_top h
-  filter_upwards [ae_eventually_not_mem hm] with x hx
+  filter_upwards [ae_eventually_notMem hm] with x hx
   filter_upwards [hx] with n hn
   exact le_of_not_gt hn
 end ProjectivePairs

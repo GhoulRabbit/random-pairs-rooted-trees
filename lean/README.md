@@ -1,18 +1,79 @@
 # Lean verification · version 3.0
 
-This directory accompanies [Sharp index bounds for random generators of iterated wreath products](../paper.pdf). The 43 local modules have axiom reports for 202 declarations. See [verification.txt](verification.txt) and Section 15 of the paper.
+This directory accompanies [Sharp index bounds for random generators of iterated wreath products](../paper.pdf). The 43 local modules have axiom reports for 202 declarations. See [verification record](verification-4.37.1.json) and Section 15 of the paper.
 
-## Build
+## Lean 4.37.1
 
-Use Lean 4.19.0 with [the pinned mathlib revision](lakefile.toml), Python 3.10 or later, and Lake. In this directory run
+43 source files compiled with 0 warnings. The [record](verification-4.37.1.json) gives the source hashes, build order, warning counts and dependency revisions. The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) fix Lean and [mathlib](https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+The following 47 declarations now depend on `Classical.choice`.
+
+<details>
+<summary>Show all 47 declaration names</summary>
+
+* `Alternating.Causal.iff_take`
+* `Alternating.action`
+* `Alternating.digit_encode`
+* `Alternating.digits_unique`
+* `Alternating.encode_causal`
+* `Alternating.encode_injective`
+* `Alternating.full_read`
+* `Alternating.level_apply`
+* `Alternating.level_digits`
+* `Alternating.level_eq`
+* `Alternating.level_take`
+* `Alternating.ofLabels_apply`
+* `Alternating.onto`
+* `Alternating.prefix_iff`
+* `Alternating.read_take`
+* `Alternating.restrict_equal`
+* `Alternating.table_fill`
+* `Alternating.take_extend`
+* `Alternating.view_onto`
+* `Forest.mem_eraseAt`
+* `Odometer.Frame.Here.const`
+* `Odometer.Frame.Here.known`
+* `Odometer.Frame.Here.scanned`
+* `Odometer.Frame.Here.sub`
+* `Odometer.Frame.Here.times`
+* `Odometer.Frame.Here.up`
+* `Odometer.Frame.Known.level`
+* `Odometer.Frame.Known.sub`
+* `Odometer.Frame.Portrait.cocycle`
+* `Odometer.Frame.Portrait.determined`
+* `Odometer.Frame.Portrait.unit`
+* `Odometer.Frame.Signature.recover`
+* `Odometer.Frame.Signature.scans`
+* `Odometer.Frame.count_absent`
+* `Odometer.Frame.count_at`
+* `Odometer.Frame.decorated_counts`
+* `Odometer.Frame.decorated_evaluation`
+* `Odometer.Frame.edge_identity`
+* `Odometer.Frame.local_recover`
+* `WeakBranch.Traced.const`
+* `WeakBranch.Traced.finite_test`
+* `WeakBranch.Traced.scanned`
+* `WeakBranch.scan_add`
+* `WeakBranch.scan_mul`
+* `WeakBranch.scan_neg`
+* `WreathRank.member`
+* `WreathRank.prefix_difference`
+
+</details>
+
+155 previously checked axiom sets are unchanged.
+
+The direct build used the default warning policy. The logs were checked separately for warnings. The earlier scripts and verification records refer to Lean 4.19.0. The current run used direct compilation and separate axiom checks.
+
+From this directory, with Elan, Git and Python 3.11 or later installed, run
 
 ```sh
 lake update
 lake exe cache get
-lake env python verify.py --jobs 2 --report fresh.txt
+python verify-4.37.1.py
 ```
 
-The script compiles in an empty object directory, treats warnings as errors, and checks each theorem and lemma against the axiom report. Compare `fresh.txt` with [verification.txt](verification.txt). Each declaration uses a subset of `propext`, `Classical.choice` and `Quot.sound`. The file digests refer to the LF sources in the repository. Use a checkout that preserves line endings for a byte comparison.
+The [rebuild script](verify-4.37.1.py) checks the pinned revisions and source hashes, compiles the files in a fresh directory and compares the axiom reports by name. Use `python verify-4.37.1.py --inputs-only` for a source and configuration check without compilation. For the original commands and evidence, check out the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/0ffe55b813719ac6c7a2f087581d72c90238053e).
 
 ## A prescribed free boundary action
 

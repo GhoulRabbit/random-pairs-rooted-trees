@@ -4,6 +4,7 @@ import Mathlib.Data.Fintype.Basic
 /-! Isolation by reserving a final coordinate for the second entry of a bracket.
 The groups G i may differ, and no finiteness condition on the groups is needed. -/
 namespace Forest
+open scoped commutatorElement
 variable {I F : Type*} [Group F] {G : I → Type*} [∀ i, Group (G i)]
 
 def derivedAt (A : Type*) [Group A] : Subgroup A :=
@@ -25,7 +26,7 @@ theorem correct_errors (f : ∀ i, F →* G i) (n : ℕ)
   induction s using Finset.induction_on with
   | empty => exact ⟨a, (mem_eraseAt _ _ _).mpr (by simp), rfl, by rw [inv_mul_cancel]; exact (derivedAt F).one_mem⟩
   | @insert j s hj ih =>
-    rw [Finset.card_insert_of_not_mem hj] at hs
+    rw [Finset.card_insert_of_notMem hj] at hs
     have his : i ∉ s := fun h => hi (Finset.mem_insert_of_mem h)
     have hji : j ≠ i := by
       intro h
@@ -44,7 +45,7 @@ theorem correct_errors (f : ∀ i, F →* G i) (n : ℕ)
       have hh := (derivedAt (G j)).mul_mem ha hd
       rwa [← map_mul, mul_inv_cancel_left] at hh
     have hj' : j ∉ insert i s := by simp [hji,hj]
-    have hc := prev j (insert i s) hj' (by rwa [Finset.card_insert_of_not_mem his])
+    have hc := prev j (insert i s) hj' (by rwa [Finset.card_insert_of_notMem his])
       ((derivedAt (G j)).inv_mem hbj)
     obtain ⟨c,hc,hcj⟩ := hc
     have hcc := (mem_eraseAt _ _ _).mp hc.2

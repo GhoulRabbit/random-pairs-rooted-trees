@@ -31,7 +31,7 @@ variable (K) in
 def translated (v : I → R) : R →ₗ[K] (I → R) where
   toFun r := fun i => r * v i
   map_add' x y := by ext; simp [add_mul]
-  map_smul' c x := by ext; simp [smul_mul_assoc]
+  map_smul' c x := by ext; simp
 
 variable (K) in
 theorem prefix_difference (full : Function.Surjective (ev a))
@@ -71,7 +71,7 @@ theorem incidence (w : List I) :
     simp only [derivative, ev, map_mul, add_mul, Finset.sum_add_distrib, mul_assoc,
       ← Finset.mul_sum, ih]
     rw [Finset.sum_eq_single j]
-    · simp only [if_true, one_mul, mul_sub, mul_one]
+    · simp only [ite_true, one_mul, mul_sub, mul_one]
       abel
     · intro i _ h
       simp [Ne.symm h]

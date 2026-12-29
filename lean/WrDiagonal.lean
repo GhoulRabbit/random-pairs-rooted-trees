@@ -33,7 +33,7 @@ theorem diagonal_bound [Finite G] (U : Submodule K (X → K)) (r : ℕ)
     finrank K U ≤ r := by
   classical
   let B := Basis.ofSpan (coordinate_span U)
-  letI := FiniteDimensional.fintypeBasisIndex B
+  let := FiniteDimensional.fintypeBasisIndex B
   have in_range : ∀ i, B i ∈ Set.range (atPoint U) :=
     fun i => Basis.ofSpan_subset (coordinate_span U) ⟨i,rfl⟩
   choose sel sel_eq using in_range

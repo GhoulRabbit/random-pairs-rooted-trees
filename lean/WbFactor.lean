@@ -1,5 +1,6 @@
 import WbWords
 import Mathlib.Topology.Algebra.Group.Basic
+import Mathlib.Topology.Algebra.Group.Subgroup
 
 /-! Passing from finite observations of positive words to continuous morphisms
 on the closed subgroup they generate. -/
@@ -87,7 +88,7 @@ theorem word_factor [Finite P] (a : I → G) (b : I → Q) (π : G →* P)
     rw [isOpen_iff_forall_mem_open]
     intro h hh
     refine ⟨{t : generated a | π t.val = π h.val}, ?_,
-      (hπ h.val).preimage continuous_subtype_val, rfl⟩
+      (hπ h.val).preimage continuous_subtypeVal, rfl⟩
     intro t ht
     exact (he (w t) (w h) ((hw _).trans (Eq.trans ht (hw _).symm))).trans hh
   · intro i

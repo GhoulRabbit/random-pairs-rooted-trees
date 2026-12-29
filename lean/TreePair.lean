@@ -21,7 +21,7 @@ noncomputable def finiteDefect (p n : ℕ) (x : View p n × View p n) : ℝ :=
 
 variable {p : ℕ}
 
-def pairGroup [Fact (1 < p)] (x : W p × W p) : Subgroup (W p) :=
+noncomputable def pairGroup [Fact (1 < p)] (x : W p × W p) : Subgroup (W p) :=
   (Subgroup.closure {x.1,x.2}).topologicalClosure
 
 theorem pair_defect [Fact (1 < p)] [NeZero p] (hp : Nat.Prime p) (n : ℕ) (x : W p × W p) :
@@ -57,7 +57,7 @@ theorem uniform_level (n : ℕ) (y : View p n) :
 theorem pair_level (n : ℕ) (u : View p n × View p n) :
     ((uniformTree p).prod (uniformTree p)) (restrictPair p n ⁻¹' {u}) =
       (Nat.card (View p n × View p n) : ℝ≥0∞)⁻¹ := by
-  haveI : IsProbabilityMeasure (uniformTree p) := ⟨whole_mass _⟩
+  have : IsProbabilityMeasure (uniformTree p) := ⟨whole_mass _⟩
   have h : restrictPair p n ⁻¹' {u} =
       ((level p n) ⁻¹' {u.1.val}) ×ˢ ((level p n) ⁻¹' {u.2.val}) := by
     ext x

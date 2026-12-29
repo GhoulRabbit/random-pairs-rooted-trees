@@ -27,7 +27,7 @@ theorem count_at (i : I) (z : A.X n) (t : List (I × A.X n)) (hi : i ∈ s) :
   | cons j w ih =>
     rw [decorate, scan]
     by_cases hj : j ∈ s
-    · rw [if_pos hj, count, scan, ← ih, count]
+    · rw [ite_eq_left hj, count, scan, ← ih, count]
       by_cases h : i = j
       · subst j
         by_cases e : A.atPoint a x w = z
@@ -35,7 +35,7 @@ theorem count_at (i : I) (z : A.X n) (t : List (I × A.X n)) (hi : i ∈ s) :
         · simp [e, Ne.symm e]
       · simp [h]
     · have hne : i ≠ j := fun e => hj (e ▸ hi)
-      rw [if_neg hj, if_neg hne, zero_add, ih]
+      rw [ite_eq_right hj, ite_eq_right hne, zero_add, ih]
 
 theorem count_absent (i : I) (z : A.X n) (t : List (I × A.X n)) (hi : i ∉ s) :
     (fun w => count p ((i,z)::t) (A.decorate a x s w)) = fun _ => 0 := by
@@ -46,10 +46,10 @@ theorem count_absent (i : I) (z : A.X n) (t : List (I × A.X n)) (hi : i ∉ s) 
     rw [decorate]
     by_cases hj : j ∈ s
     · have hne : i ≠ j := fun e => hi (e.symm ▸ hj)
-      rw [if_pos hj, count, scan]
+      rw [ite_eq_left hj, count, scan]
       rw [count] at ih
-      simp only [Prod.mk.injEq, hne, false_and, if_false, zero_add, ih]
-    · rw [if_neg hj, ih]
+      simp only [Prod.mk.injEq, hne, false_and, ite_false, zero_add, ih]
+    · rw [ite_eq_right hj, ih]
 
 theorem decorated_counts (h : ∀ i ∈ s, A.LocalScans a p i)
     (t : List (I × A.X n)) :
@@ -83,9 +83,9 @@ theorem decorated_evaluation {b : I → Q} {P : A.X n → Q}
   | cons i w ih =>
     rw [ev, ih, decorate, at_cons]
     by_cases hi : i ∈ s
-    · rw [if_pos hi, ev]
+    · rw [ite_eq_left hi, ev]
       simp only [edge, mul_assoc, mul_inv_cancel_left]
-    · rw [if_neg hi, fixed i hi]
+    · rw [ite_eq_right hi, fixed i hi]
       simp only [mul_assoc]
 
 variable [Fact p.Prime] [Finite Q]
@@ -94,7 +94,7 @@ theorem marked_walk (hp : IsPGroup p Q) (b : I → Q) (P : A.X n → Q)
     (fixed : ∀ j ∉ s, ∀ u, P (A.act n (a j) u) = b j * P u) (x : A.X n) :
     ∃ m, ∀ u w, A.act m (ev a u) = A.act m (ev a w) → ev b u = ev b w := by
   classical
-  letI := Fintype.ofFinite (A.X n)
+  let := Fintype.ofFinite (A.X n)
   let r := s ×ˢ (Finset.univ : Finset (A.X n))
   have hs : ∀ j ∉ r, A.edge a b P j = 1 := by
     rintro ⟨i,z⟩ hz

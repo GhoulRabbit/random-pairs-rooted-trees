@@ -3,6 +3,7 @@ import Mathlib.Tactic.Group
 
 /-! Moving a subtree once, and moving it to two distinct places. -/
 namespace Forest
+open scoped commutatorElement
 
 variable {G : Type*} [Group G]
 

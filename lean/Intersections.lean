@@ -37,8 +37,8 @@ theorem balanced (K : I → Subgroup F) [∀ i, (K i).Normal] (f : F →* U)
     let b := s \ a
     have hb : b.card ≤ 2^q := by
       dsimp [b]
-      rw [Finset.card_sdiff ha,he]
-      rw [pow_succ] at small
+      rw [Finset.card_sdiff_of_subset ha,he]
+      rw [Nat.pow_succ 2 q] at small
       omega
     have hab : ⁅simultaneous K a,simultaneous K b⁆ ≤ simultaneous K s := by
       apply Subgroup.commutator_le.mpr

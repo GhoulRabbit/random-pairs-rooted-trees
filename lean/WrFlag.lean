@@ -14,7 +14,7 @@ theorem descend (U : Submodule K V)
     ∀ i, x i ∈ U := by
   intro i
   by_contra hi
-  obtain ⟨l,hl,hlU⟩ := Submodule.exists_dual_map_eq_bot_of_nmem hi inferInstance
+  obtain ⟨l,hl,hlU⟩ := Submodule.exists_dual_map_eq_bot_of_notMem hi inferInstance
   have eq (a : I) : l (D a (x a)) = l (x a) := by
     have t : l (D a (x a) - x a) ∈ U.map l := ⟨_, hx a, rfl⟩
     rw [hlU, Submodule.mem_bot, map_sub] at t

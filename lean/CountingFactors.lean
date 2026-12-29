@@ -7,6 +7,7 @@ import Mathlib.Algebra.Group.Pi.Basic
 /-! An epimorphism to a small group cannot retain nonabelian images
 of every factor of a direct product. -/
 namespace Forest
+open scoped commutatorElement
 
 
 variable {I G H : Type*} [DecidableEq I] [Group G] [Group H]
@@ -68,7 +69,7 @@ theorem abelian_factor_image [Finite I] [Finite H] (f : (I → G) →* H)
     (small : Nat.card H < 2 ^ Nat.card I) (x z : I → G) :
     ⁅f x, f z⁆ = 1 := by
   classical
-  letI := Fintype.ofFinite I
+  let := Fintype.ofFinite I
   have hold : ∀ s : Finset I, ∀ b : I → G, (∀ i, i ∉ s → b i = 1) → ⁅f x, f b⁆ = 1 := by
     intro s
     induction s using Finset.induction_on with

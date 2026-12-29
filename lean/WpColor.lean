@@ -25,7 +25,7 @@ theorem color (ρ : F →* Equiv.Perm X) (b : F →* Q)
   have hr (g : F) (x : X) : r (ρ g x) = r x := by
     unfold r
     congr 1
-    exact h g x
+    exact congrArg (fun s : Set X => fun y => y ∈ s) (h g x)
   have hs (x : X) : ∃ t, ρ t (r x) = x := Classical.choose_spec (ne x)
   choose t ht using hs
   refine ⟨fun x => b (t x), fun g x => ?_⟩
@@ -58,11 +58,11 @@ theorem Boundary.uniform [CompactSpace F] (hc : ∀ n, OpenFibres ((A.act n).com
   let t (n : ℕ) : Set (F × Y) :=
     {z | b z.1 ≠ 1 ∧ A.act n (ι z.1) (B.proj n z.2) = B.proj n z.2}
   have cl (n : ℕ) : IsClosed (t n) := by
+    change IsClosed ({z : F × Y | b z.1 ≠ 1} ∩ {z : F × Y | A.act n (ι z.1) (B.proj n z.2) = B.proj n z.2})
     refine IsClosed.inter ?_ ?_
     · have e : {z : F × Y | b z.1 ≠ 1} = {z : F × Y | b z.1 = b 1}ᶜ := by
         ext z
         simp
-      change IsClosed {z : F × Y | b z.1 ≠ 1}
       rw [e]
       exact ((hb 1).preimage continuous_fst).isClosed_compl
     · rw [← isOpen_compl_iff, isOpen_iff_forall_mem_open]
@@ -81,7 +81,7 @@ theorem Boundary.uniform [CompactSpace F] (hc : ∀ n, OpenFibres ((A.act n).com
     simp only [B.eqv] at he ⊢
     exact B.down n _ _ he
   by_contra h
-  push_neg at h
+  push Not at h
   have ne (n : ℕ) : (t n).Nonempty := by
     obtain ⟨g,x,e,hg⟩ := h n
     obtain ⟨y,rfl⟩ := B.onto n x

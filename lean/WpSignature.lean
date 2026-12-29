@@ -59,7 +59,7 @@ def LevelNull (A : Frame G) (a : I → G) :=
 
 omit [DecidableEq I] in
 theorem LevelNull.finite [Finite I] : LevelNull A a := by
-  letI := Fintype.ofFinite I
+  let := Fintype.ofFinite I
   exact fun _ => ⟨Finset.univ, fun j h => (h (Finset.mem_univ j)).elim⟩
 
 theorem primitive_scans (hn : A.LevelNull a)

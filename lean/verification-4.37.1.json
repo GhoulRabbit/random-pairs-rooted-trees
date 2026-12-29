@@ -1,0 +1,1922 @@
+{
+  "auditImports": [
+    "CountingFactors.lean",
+    "DisjointBrackets.lean",
+    "WrDiagonal.lean",
+    "WrEnvelope.lean",
+    "WrFlag.lean",
+    "WrIncidence.lean",
+    "WrProbe.lean",
+    "Isolation.lean",
+    "WpOdometer.lean",
+    "WrFunctions.lean",
+    "WpProbability.lean",
+    "CyclicConclusion.lean"
+  ],
+  "axiomChanges": {
+    "Alternating.Causal.iff_take": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.action": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.digit_encode": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.digits_unique": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.encode_causal": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.encode_injective": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.full_read": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.level_apply": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.level_digits": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.level_eq": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.level_take": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.ofLabels_apply": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.onto": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.prefix_iff": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.read_take": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.restrict_equal": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.table_fill": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.take_extend": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Alternating.view_onto": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Forest.mem_eraseAt": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.const": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.known": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.scanned": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.sub": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.times": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Here.up": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Known.level": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Known.sub": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Portrait.cocycle": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Portrait.determined": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Portrait.unit": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Signature.recover": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.Signature.scans": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.count_absent": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.count_at": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.decorated_counts": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.decorated_evaluation": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.edge_identity": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Odometer.Frame.local_recover": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.Traced.const": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.Traced.finite_test": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.Traced.scanned": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.scan_add": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.scan_mul": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WeakBranch.scan_neg": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WreathRank.member": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "WreathRank.prefix_difference": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "axioms": {
+    "Alternating.Causal.iff_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.all_levels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.compare_dist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.cost_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.cost_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.cyclic_from_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.density_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.density_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.digit_encode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.digits_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.dist_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.dist_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.encode_causal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.encode_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.exact_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.fiber_measure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.fiber_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.finiteView_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.full_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.full_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.gap_min": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.gap_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.identity_dist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.inv_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.labels_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_digits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_fiber_open": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_nhds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_separates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.level_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.log_card_view": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.lower_ball": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.lower_dim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.map_top_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.mass_at_level": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.mass_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.normalized_metric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.ofLabels_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.onto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.order_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.pair_defect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.pair_level": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.polynomial_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.prefix_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.previous": [
+      "Quot.sound"
+    ],
+    "Alternating.rad_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.rad_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.rad_tends": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.radius_anti": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.radius_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.radius_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.read_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.restrict_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.strict_view": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.subgroup_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.sum_dist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.symmetric_dist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.table_fill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.table_size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.take_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.uniform_level": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.upper_ball": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.upper_dim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.view_onto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.whole_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Alternating.word_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.abelian_factor_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.balanced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.commute_if_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.correct_errors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.distinct_choices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.forced_derived": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.isolate_derived": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.isolate_left": [
+      "propext"
+    ],
+    "Forest.isolate_right": [
+      "propext"
+    ],
+    "Forest.mem_eraseAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.moved": [
+      "propext"
+    ],
+    "Forest.one_bracket": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.product_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.simultaneous_derived": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Forest.two_moves": [
+      "propext"
+    ],
+    "Forest.two_places": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Above.refl": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Above.trans": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Boundary.uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Carry.increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.known": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.scanned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.times": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Here.up": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Known.level": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Known.sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Known.sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.LevelNull.finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.almost_sure_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.closed_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.cocycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.determined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.hits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.local_scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.localized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.recur": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.separates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.span_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.span_of_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.span_scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.supplies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Portrait.unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Reads.mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Scans.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Signature.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.Signature.scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.all_scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.at_cons": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.at_nil": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.color": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.count_absent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.count_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.decorated_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.decorated_evaluation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.edge_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.extends_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.extends_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.finite_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.free_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.local_recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.marked_walk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.odometer_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.odometer_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.odometer_scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.primitive_scans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Odometer.Frame.span_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ProjectivePairs.count_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ProjectivePairs.polynomial_ae": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.OpenFibres.continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.Traced.const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.Traced.finite_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.Traced.scanned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.Traced.summed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.all_good": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.compact_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.compatible_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.ev_append": [
+      "propext"
+    ],
+    "WeakBranch.finite_p_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.generated_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.generated_minimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.generator_ext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.good_of_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.good_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.graph_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.positive_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.positive_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.pow_word": [
+      "propext"
+    ],
+    "WeakBranch.scan_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.scan_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.scan_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.scan_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.support_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeakBranch.word_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.all_differences": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.annihilates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.at_letter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.clipped_attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.clipped_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.coordinate_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.correspondence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.cycle_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.diagonal_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.encoded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.exact_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.exact_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.faithful": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.flag_detection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.functions_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.functions_equiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.generators_ext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.incidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.integrate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.join": [
+      "propext"
+    ],
+    "WreathRank.member": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.prefix_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.prim_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.primitive_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.probe_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.read_cocycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.same": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.spanning": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.unit_edge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WreathRank.zero_at_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilerOptions": [
+    "-j",
+    "1"
+  ],
+  "formalizationTag": "lean-v4.37.1",
+  "format": 1,
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "method": "Direct compilation and named axiom queries. The original version-specific wrapper was not run.",
+  "modules": [
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "CountingFactors.lean",
+      "sha256": "39018dd5317dccf5094278b169246a53e9be9205612f9d112f834c189d60af0c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "Digits.lean",
+      "sha256": "bb7c6bae27de65f7f7027ed15ec46a7aeed56b8e067601ca381d5b0fb6685aa8",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "DisjointBrackets.lean",
+      "sha256": "e8f131563c3bee62505a469543f19aac10135a175c3113b691bd6b664f616ba9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "Intersections.lean",
+      "sha256": "438c2f339513b852050fc9cc7e6faf0845dc1beabc93bf3a0da1e74a0bede20e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "PolynomialTail.lean",
+      "sha256": "47ffbc4143861f89746f9fa616c9da9732d5d66499d3ba720d127d00fa705866",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WbWords.lean",
+      "sha256": "b2cc2e2b5179947bc276f7a7c49d1729ec3be44b9946238aa0dfb6af303a2137",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WrDiagonal.lean",
+      "sha256": "e780107882a7521f4a0a87a537481923faeea7db0a4635a8807c0ba09a7a031c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WrEnvelope.lean",
+      "sha256": "b7144936ba9bca16d40cdd7289c8f3e99d856f6d7f24f46801b853069fb6f8b8",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WrFlag.lean",
+      "sha256": "f66217fe89b685adc19e182c936bca29fa039ee751cee549e7019e8681a37ff0",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WrIncidence.lean",
+      "sha256": "bf1b8c82c9299e3d7befa997be0365614764ce9b309d752c8fc304df590f4fbd",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "WrProbe.lean",
+      "sha256": "0a07423580c20189874410ea8818007da28dcac440493340958fed6dcf7ca149",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Digits.lean"
+      ],
+      "path": "Restriction.lean",
+      "sha256": "2fcab39bf22bb380d4ddd0034929dbe8e6a213eb9a66bf5de68c962e1ba996e9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Intersections.lean"
+      ],
+      "path": "Isolation.lean",
+      "sha256": "876e2f8eda520fae0b61ce3546cd4a3f8e927fbbbbff31be2e28cb3bcb71174b",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WbWords.lean"
+      ],
+      "path": "WbFactor.lean",
+      "sha256": "b992296c7f09cb1c6d0f0315d09e21c5d8de428569ed48580c2beb201a621d62",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Restriction.lean"
+      ],
+      "path": "Orders.lean",
+      "sha256": "42e1a5a09a41e7a42004d3f9db78caeb57401ad0ec70d80a24da824c103c7698",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WbFactor.lean"
+      ],
+      "path": "WpExtension.lean",
+      "sha256": "57ae008e9ca2767b179e5eefddb435202da34821d967ddda7aa60f366d494563",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WbFactor.lean"
+      ],
+      "path": "WrDerivative.lean",
+      "sha256": "d339156b65102c71822e120491ac2e06cd8b64adaf8db366206bb2d3e28365b4",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Orders.lean"
+      ],
+      "path": "Density.lean",
+      "sha256": "f03541b1a83cb10ec4ecee973bc06fbfab660725b73532ab0d2eb12b512e3bc3",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpExtension.lean"
+      ],
+      "path": "WpRead.lean",
+      "sha256": "ed4d945565101911d559f1f1942226e3c653d1d6d01c89c17c720a12e31e7b0e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WrDerivative.lean"
+      ],
+      "path": "WrCocycle.lean",
+      "sha256": "6c2be07a415682115b3a40d8b32c65b3db59dc818cd47b5e295a2850e9ee1dec",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Density.lean"
+      ],
+      "path": "Topology.lean",
+      "sha256": "18d6e6f2e1fb099c20ed403ed6e00f8be2bb7a56c90391a69bede788963d6108",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpRead.lean"
+      ],
+      "path": "WpColor.lean",
+      "sha256": "7fb0e377725c99ddb967e17c35948a2379841bf217729afb9da0525341f414d3",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpRead.lean"
+      ],
+      "path": "WpSignature.lean",
+      "sha256": "044ba983b88e38bb1901fe034dbb07551d81005753eef3d4dcb99066642dac73",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WrCocycle.lean"
+      ],
+      "path": "WrCorrespondence.lean",
+      "sha256": "3343c561bccb94098d54b939e34bf8dffcc4544488139ea978bf24b1991a244d",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "Topology.lean"
+      ],
+      "path": "TreeMetric.lean",
+      "sha256": "792bcb24faed90262dfa31ccc98ecd0e8cd0f29c9cfd134713fbdd001a6f5d89",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpSignature.lean"
+      ],
+      "path": "WpLocalized.lean",
+      "sha256": "8bd194dd8f0219f90cf65301adbb0074d33763b43b8c84e88185f23600418fe4",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpSignature.lean"
+      ],
+      "path": "WpOdometer.lean",
+      "sha256": "c54f585253ef140e46d00ec815c78499441c58747be5ec581033c816d635a573",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WrCorrespondence.lean"
+      ],
+      "path": "WrFunctions.lean",
+      "sha256": "785621346dfc9c93cfdc2aacf7adb816084c3a882e2235fb4ba3dc1e18a662e8",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "TreeMetric.lean"
+      ],
+      "path": "CompactTree.lean",
+      "sha256": "8873c1751fcf82697e8611103fce2eb9619c635b174105ff78ce5b78f82d39c9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpLocalized.lean"
+      ],
+      "path": "WpDecorate.lean",
+      "sha256": "96ef9336b2f84ae91db1c1a4491b24f38e1d624b777596006fb3cea61cba7dec",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpLocalized.lean"
+      ],
+      "path": "WpPortrait.lean",
+      "sha256": "601fa2b2e77e739b98ece2510e42bb6ea3fe03e908697d013437e73de56a855c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "CompactTree.lean"
+      ],
+      "path": "FiberMass.lean",
+      "sha256": "3ce2640741a5789db550ec118e5b82716a420153fbbf3485913313cd22bbea90",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpPortrait.lean"
+      ],
+      "path": "WpRowSpan.lean",
+      "sha256": "df1f6d54d272a12eb435b6f3621c65efc570b354767fde74260ee3d8fa167006",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "FiberMass.lean"
+      ],
+      "path": "LevelMass.lean",
+      "sha256": "698b610bbd10637532a78edb4db0131718805bdfd2c00d52e4b92c36ac44aad0",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpColor.lean",
+        "WpDecorate.lean",
+        "WpRowSpan.lean"
+      ],
+      "path": "WpProduct.lean",
+      "sha256": "9d4ded42e3bdae845ff70de724739cfac591668ebe4ba243f7754ddf463af3d8",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "LevelMass.lean"
+      ],
+      "path": "TreeScale.lean",
+      "sha256": "438d4195e14b036b2701df613de69d5889888877b4d8ca5c3d0942cab38b4d7c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpProduct.lean"
+      ],
+      "path": "WpRepeat.lean",
+      "sha256": "940cf3c399a13e2a037e038f0c6f24fdaa4249ecfb0718eaebb9b5e6bce7c97f",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "TreeScale.lean"
+      ],
+      "path": "TreeCover.lean",
+      "sha256": "04136ae19b0767d53f1ff490a927eb5c025bea0da05ab1d0665ce15c9a7f30b7",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "TreeScale.lean"
+      ],
+      "path": "TreeLower.lean",
+      "sha256": "7571dada98e2cc04e77c69c1ed778c41c2c198bba6bfe5b81e7855659d30a910",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "WpRepeat.lean"
+      ],
+      "path": "WpProbability.lean",
+      "sha256": "047ecbbc7e07ea5f41f8e8a713512dc73e98ccfa9787bff5010df61dcf7b4b39",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "TreeCover.lean",
+        "TreeLower.lean"
+      ],
+      "path": "HausdorffProof.lean",
+      "sha256": "e6f7e444685c8d92ffa95d84911a522a2504f3aa9f03379f9b9b42e30dc0ebd3",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "HausdorffProof.lean",
+        "PolynomialTail.lean"
+      ],
+      "path": "TreePair.lean",
+      "sha256": "cd0f58e28c8b5693b83733c765189d3498967cb0093a8342a54869f6dae18030",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "TreePair.lean"
+      ],
+      "path": "CyclicConclusion.lean",
+      "sha256": "6e7db784be030aaadf41c6e04d14a1c691662f88ce99f174e21599dd35278e09",
+      "warnings": 0
+    }
+  ],
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "paperVersion": "3.0",
+  "previousCommit": "0ffe55b813719ac6c7a2f087581d72c90238053e",
+  "priorAxiomCount": 202,
+  "scope": "Compilation of the listed Lean sources. See README.md for the scope of the proofs.",
+  "sourceFiles": 43,
+  "warningCount": 0
+}

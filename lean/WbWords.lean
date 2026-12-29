@@ -122,7 +122,7 @@ theorem good_shift (a : I → Q) (g : Q) :
   simp only [← mul_assoc]
   exact hf _
 
-def shiftAction (p : ℕ) (a : I → Q) :
+@[instance_reducible] def shiftAction (p : ℕ) (a : I → Q) :
     MulAction Q ((Q → ZMod p) ⧸ good p a) where
   smul g := QuotientAddGroup.map _ _ (shift p g) (good_shift a g)
   one_smul x := by
@@ -151,9 +151,9 @@ theorem telescope (a : I → Q) (hs : ∀ i ∉ s, a i = 1) (f : Q → ZMod p) (
   | cons j w ih =>
     simp only [ev, scan, Finset.sum_add_distrib, Finset.sum_ite_eq', diff, ← mul_assoc]
     by_cases h : j ∈ s
-    · rw [if_pos h, ih]
+    · rw [ite_eq_left h, ih]
       abel
-    · rw [if_neg h, hs j h, mul_one, zero_add, ih]
+    · rw [ite_eq_right h, hs j h, mul_one, zero_add, ih]
 
 theorem good_of_invariant (a : I → Q) (hs : ∀ i ∉ s, a i = 1) (f : Q → ZMod p)
     (hinv : ∀ g, shift p g f - f ∈ good p a) : f ∈ good p a := by
@@ -165,7 +165,7 @@ theorem good_of_invariant (a : I → Q) (hs : ∀ i ∉ s, a i = 1) (f : Q → Z
     specialize he 1
     change Traced (fun w => f (((b * a i)⁻¹)⁻¹ * (1 * ev a w)) -
       f ((b⁻¹)⁻¹ * (1 * ev a w))) at he
-    simpa only [inv_inv, one_mul] using he
+    simpa only [inv_inv, one_mul] using! he
   have h := (Traced.const (I := I) (f b)).add (Traced.summed s
     (fun i => scan i (diff a f b i)) (fun i => (ht i).scanned i))
   have e : (fun w => f (b * ev a w)) = (fun _ => f b) +
@@ -185,7 +185,7 @@ Every element has additive order dividing p, so a nonzero quotient would force o
 theorem all_good (hp : IsPGroup p Q) (a : I → Q) (hs : ∀ i ∉ s, a i = 1) (f : Q → ZMod p) : f ∈ good p a := by
   classical
   let L := (Q → ZMod p) ⧸ good p a
-  letI : MulAction Q L := shiftAction p a
+  let : MulAction Q L := shiftAction p a
   by_contra hf
   have hne : (↑f : L) ≠ 0 := fun e => hf ((QuotientAddGroup.eq_zero_iff _).mp e)
   have ho : p • (↑f : L) = 0 := by
@@ -217,7 +217,7 @@ theorem support_separation (hp : IsPGroup p Q) (a : I → Q) (hs : ∀ i ∉ s, 
     ∃ s : Finset (List I), ∀ u v : List I,
       (∀ j ∈ s, count p j u = count p j v) → ev a u = ev a v := by
   classical
-  letI : Fintype Q := Fintype.ofFinite Q
+  let : Fintype Q := Fintype.ofFinite Q
   have read (b : Q) : Traced (fun w => if ev a w = b then (1 : ZMod p) else 0) := by
     have h := all_good hp a hs (fun x => if x = b then 1 else 0)
     specialize h 1
@@ -233,7 +233,7 @@ theorem support_separation (hp : IsPGroup p Q) (a : I → Q) (hs : ∀ i ∉ s, 
 theorem finite_p_separation [Finite I] (hp : IsPGroup p Q) (a : I → Q) :
     ∃ s : Finset (List I), ∀ u v : List I,
       (∀ j ∈ s, count p j u = count p j v) → ev a u = ev a v := by
-  letI : Fintype I := Fintype.ofFinite I
+  let : Fintype I := Fintype.ofFinite I
   exact support_separation (s := Finset.univ) hp a fun i h => (h (Finset.mem_univ i)).elim
 
 end FiniteTargets

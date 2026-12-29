@@ -4,6 +4,8 @@ Zirun Nie · Qiuzhen College, Tsinghua University · Version 3.0 · 20 December 
 
 [Paper page](https://ghoulrabbit.github.io/random-pairs-rooted-trees/) · [Paper (PDF)](paper.pdf) · [TeX source](paper.tex) · [Citation file](CITATION.cff) · [All preprints](https://ghoulrabbit.github.io/)
 
+**Lean 4.37.1.** [`lean-v4.37.1`](https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/lean-v4.37.1) fixes the proof files and toolchain for this check. See [build instructions](lean/README.md) and the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/random-pairs-rooted-trees/tree/0ffe55b813719ac6c7a2f087581d72c90238053e). The manuscript remains at version 3.0. Its statements and the scope of the formalization are unchanged. Historical checksums and version-specific scripts apply to the original snapshot.
+
 ## The binary odometer in free pro-2 groups
 
 Can the odometer on the rooted binary tree belong to a free pro-2 group?
@@ -70,9 +72,9 @@ Assume that all local groups are transitive and of degree between two and D. If 
 
 ## Proofs and reproduction
 
-Lean 4.19.0 checked 43 modules with axiom reports for 202 declarations. These cover the continuous extension argument given the action, character and sampling data, the relation and cocycle identities, rank lemmas, the finite separation of derived groups and the passage from a finite mean bound to full dimension. Section 15 gives the precise inputs. The tree-specific constructions, the classification of products of shift sums and the probability estimates for the index laws are proved in the paper.
+Lean 4.37.1 checked 43 modules with axiom reports for 202 declarations. These cover the continuous extension argument given the action, character and sampling data, the relation and cocycle identities, rank lemmas, the finite separation of derived groups and the passage from a finite mean bound to full dimension. Section 15 gives the precise inputs. The tree-specific constructions, the classification of products of shift sums and the probability estimates for the index laws are proved in the paper.
 
-[Lean guide](lean/README.md) · [Prescribed factor](lean/WpProduct.lean) · [Finite random tuple](lean/WpProbability.lean) · [Cocycles](lean/WrCorrespondence.lean) · [Functions and relations](lean/WrFunctions.lean) · [Sharp envelope](lean/WrEnvelope.lean) · [Flag argument](lean/WrFlag.lean) · [Axiom report](lean/verification.txt)
+[Lean guide](lean/README.md) · [Prescribed factor](lean/WpProduct.lean) · [Finite random tuple](lean/WpProbability.lean) · [Cocycles](lean/WrCorrespondence.lean) · [Functions and relations](lean/WrFunctions.lean) · [Sharp envelope](lean/WrEnvelope.lean) · [Flag argument](lean/WrFlag.lean) · [Axiom report](lean/verification-4.37.1.json)
 
 Four Python programs include 62,724 ordered pair tests, 5,325 comparisons of kernel images with derivatives, 2,486 subgroup and projection tests and an enumeration of 20,203 matrices over truncated polynomial rings. Compare the parsed JSON output of each program with the linked record.
 

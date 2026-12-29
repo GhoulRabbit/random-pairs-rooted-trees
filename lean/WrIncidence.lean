@@ -25,9 +25,9 @@ theorem unit_edge (i : I) (x : X) :
   ext y
   simp only [boundary, LinearMap.coe_mk, AddHom.coe_mk, Pi.sub_apply]
   rw [Finset.sum_eq_single i]
-  · simp [Pi.single_apply, Equiv.Perm.eq_inv_iff_eq]
+  · simp [Pi.single_apply, Equiv.eq_symm_apply]
   · intro j _ e
-    simp [Pi.single_apply,e,Ne.symm e]
+    simp [e]
   · intro hi
     exact (hi (Finset.mem_univ i)).elim
 

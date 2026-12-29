@@ -1,6 +1,13 @@
 import WpRepeat
 import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.MeasureTheory.Measure.MeasureSpace
+import Mathlib.MeasureTheory.Measure.Basic
+import Mathlib.MeasureTheory.Measure.CompleteLattice
+import Mathlib.MeasureTheory.Measure.Continuity
+import Mathlib.MeasureTheory.Measure.Filter
+import Mathlib.MeasureTheory.Measure.Interval
+import Mathlib.MeasureTheory.Measure.Module
+import Mathlib.MeasureTheory.Measure.OuterMeasure
+import Mathlib.MeasureTheory.Measure.Sum
 
 /-! The almost sure universal property. The input is a law on rows.
 For every pattern we assume a geometric bound on the probability of
@@ -24,7 +31,7 @@ theorem hits (law : D.Trials y μ) (n : ℕ) (f : I → A.X n → ZMod p) (κ : 
     ∀ᵐ ω ∂μ, ∃ m, D.row y n (κ m) ω = f := by
   obtain ⟨q,hq,hs⟩ := law n f
   rw [ae_iff]
-  apply le_antisymm _ (zero_le _)
+  refine le_antisymm ?_ zero_le
   apply le_of_tendsto_of_tendsto tendsto_const_nhds
     (ENNReal.tendsto_pow_atTop_nhds_zero_of_lt_one hq)
   refine Eventually.of_forall fun k => ?_
@@ -52,7 +59,7 @@ theorem supplies (law : D.Trials y μ) (hi : Continuous ι) (hc : ∀ n, OpenFib
   obtain ⟨l,hl⟩ := hw n 0
   refine ⟨κ n m, κ n l, ?_⟩
   rintro (g|j) x
-  · simp only [Sum.elim_inl, hκ n m l g, sub_self, reduceCtorEq, if_false]
+  · simp only [Sum.elim_inl, hκ n m l g, sub_self, reduceCtorEq, ite_false]
   · have b := congrFun (congrFun hm j) x
     have c := congrFun (congrFun hl j) x
     simp only [row, Pi.zero_apply] at b c
@@ -70,7 +77,7 @@ theorem almost_sure_product (law : D.Trials y μ) (B : Boundary A ι Y)
       ∃! f : generated (Sum.elim ι (y ω)) →* Q, Continuous f ∧
         (∀ g, f (generator (Sum.elim ι (y ω)) (.inl g)) = b g) ∧
         (∀ i, f (generator (Sum.elim ι (y ω)) (.inr i)) = c i) := by
-  letI := Fintype.ofFinite I
+  let := Fintype.ofFinite I
   filter_upwards [D.supplies y law hi hc r hr] with ω h
   intro b hb c
   exact free_product D B hi hc (fun _ _ _ => ⟨Finset.univ, fun i h => (h (Finset.mem_univ i)).elim⟩)

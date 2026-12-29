@@ -58,7 +58,7 @@ theorem odometer_primitive (C : ∀ n, Carry A p (a i) n) :
   rintro j hj w
   change j = i at hj
   subst j
-  rw [(C n).increment, if_pos rfl]
+  rw [(C n).increment, ite_eq_left rfl]
   unfold atPoint
   rw [(C n).action, hy]
 
